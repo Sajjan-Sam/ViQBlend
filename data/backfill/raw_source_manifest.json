@@ -1,0 +1,112 @@
+[
+  {
+    "file": "data/backfill/2008.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2008&to=31-12-2008&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:35 GMT",
+    "date_download_utc": "2026-12-02T12:17:35.910006+00:00",
+    "sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0",
+    "bytes": 11,
+    "rows": 0,
+    "first": null,
+    "last": null
+  },
+  {
+    "file": "data/backfill/2009.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2009&to=31-12-2009&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:31 GMT",
+    "date_download_utc": "2026-12-02T12:17:32.282727+00:00",
+    "sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0",
+    "bytes": 11,
+    "rows": 0,
+    "first": null,
+    "last": null
+  },
+  {
+    "file": "data/backfill/2010.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2010&to=31-12-2010&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:32 GMT",
+    "date_download_utc": "2026-12-02T12:17:32.622538+00:00",
+    "sha256": "1a75927f0a5a579cb8781f888a454d4a54523fe6838f8b8f625b362726afc354",
+    "bytes": 32660,
+    "rows": 117,
+    "first": "19-JUL-2010",
+    "last": "31-DEC-2010"
+  },
+  {
+    "file": "data/backfill/2011.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2011&to=31-12-2011&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:31 GMT",
+    "date_download_utc": "2026-12-02T12:17:33.321821+00:00",
+    "sha256": "395d0f027517ef93fc99f175d4f171b67b48ceb568566b90b9d9a85068703ac9",
+    "bytes": 68949,
+    "rows": 247,
+    "first": "03-JAN-2011",
+    "last": "30-DEC-2011"
+  },
+  {
+    "file": "data/backfill/2012.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2012&to=31-12-2012&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:31 GMT",
+    "date_download_utc": "2026-12-02T12:17:31.984188+00:00",
+    "sha256": "c279bb91bd7034fb83f41e13ebe1741e553b45e7634be6443343d48b570edb97",
+    "bytes": 70123,
+    "rows": 251,
+    "first": "02-JAN-2012",
+    "last": "31-DEC-2012"
+  },
+  {
+    "file": "data/backfill/2013.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2013&to=31-12-2013&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:32 GMT",
+    "date_download_utc": "2026-12-02T12:17:32.540951+00:00",
+    "sha256": "4e7935839faea1df4b91f1627c253fa7750ceb4d0c374e9c6f4848c82d6f528d",
+    "bytes": 69837,
+    "rows": 250,
+    "first": "01-JAN-2013",
+    "last": "31-DEC-2013"
+  },
+  {
+    "file": "data/backfill/2014.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2014&to=31-12-2014&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:33 GMT",
+    "date_download_utc": "2026-12-02T12:17:34.022544+00:00",
+    "sha256": "00c15fb08e61cbc20217f0977cb743fce300e42c8f9ddcb688d6d6a49b0b6cc3",
+    "bytes": 69526,
+    "rows": 244,
+    "first": "01-JAN-2014",
+    "last": "31-DEC-2014"
+  },
+  {
+    "file": "data/backfill/2015.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2015&to=31-12-2015&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:32 GMT",
+    "date_download_utc": "2026-12-02T12:17:33.264965+00:00",
+    "sha256": "2f87ba1fd8e2d16e4b1efe2d4f2f31c480a144e61ae1f7515960b5db1ccdc14e",
+    "bytes": 70867,
+    "rows": 248,
+    "first": "01-JAN-2015",
+    "last": "31-DEC-2015"
+  },
+  {
+    "file": "data/backfill/2016.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2016&to=31-12-2016&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:34 GMT",
+    "date_download_utc": "2026-12-02T12:17:34.466269+00:00",
+    "sha256": "980b78a83c42d074ecac98108b5636f93b5ea68a57089d69088a0de70c8111fc",
+    "bytes": 70624,
+    "rows": 247,
+    "first": "01-JAN-2016",
+    "last": "30-DEC-2016"
+  },
+  {
+    "file": "data/backfill/2017.json",
+    "url": "https://www.nseindia.in/api/historicalOR/vixhistory?from=01-01-2017&to=31-12-2017&csv=true",
+    "date_http": "Wed, 02 Dec 2026 12:17:33 GMT",
+    "date_download_utc": "2026-12-02T12:17:33.741503+00:00",
+    "sha256": "ae6905e160edc6363fd76cb4222c263099deae6ad772364130fb4d5118cb9914",
+    "bytes": 70862,
+    "rows": 248,
+    "first": "02-JAN-2017",
+    "last": "29-DEC-2017"
+  }
+]

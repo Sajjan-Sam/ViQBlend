@@ -1,0 +1,7 @@
+market,split,first,last,closes,returns,missing_vix
+India,Train,2010-01-04,2017-12-29,1987,1986,135
+India,Validation,2018-01-01,2019-12-31,491,491,0
+India,Test,2020-01-01,2026-11-27,1716,1716,0
+US,Train,2017-01-03,2020-06-30,879,878,0
+US,Validation,2020-07-01,2020-12-31,128,128,0
+US,Test,2021-01-04,2026-11-27,1483,1483,0

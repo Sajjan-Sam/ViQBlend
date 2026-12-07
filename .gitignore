@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.cache/
+external/
+*.zip
+*.log
+data/raw/
+data/backfill/[0-9][0-9][0-9][0-9].json
+data/sources/*.csv
+data/sources/nse_*.json
+results/evaluation/discovery_source/
+output/

@@ -1,0 +1,21 @@
+{
+  "historical_run": "vtag_e_research_20261202",
+  "source_file": "daily_forecasts.csv",
+  "source_sha256": "681b3c3b2b29b39c9b791a23655735365f902b1a3b15b991995a339e0b8a8fd1",
+  "selection": {
+    "market": "US",
+    "alpha": 0.01,
+    "candidate": "implied_t_feedback_0.05",
+    "validation_QL": 0.0391436117635159,
+    "validation_breaches": 1,
+    "validation_N": 128
+  },
+  "test": {
+    "first_date": "2021-01-04",
+    "last_date": "2026-11-27",
+    "sessions": 1483,
+    "mean_pinball_loss": 0.034742674848449784,
+    "breaches": 15,
+    "breach_rate_pct": 1.0114632501685772
+  }
+}

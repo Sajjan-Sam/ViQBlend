@@ -1,0 +1,57 @@
+{
+  "model": "ViQBlend",
+  "name": "volatility-informed quantile blend",
+  "historical_tests_exposed": true,
+  "confirmatory": false,
+  "selection": "fixed after inspection of historical candidate performance",
+  "crossing_rule": "sort issued 95% and 99% quantiles",
+  "component_order": [
+    "direct quantile regression",
+    "GJR-GARCH",
+    "implied-volatility empirical tail",
+    "adaptive expert forecast"
+  ],
+  "weights": {
+    "0.05": [
+      0.4,
+      0.15,
+      0.15,
+      0.3
+    ],
+    "0.01": [
+      0.1,
+      0.225,
+      0.225,
+      0.45
+    ]
+  },
+  "adaptive_rate": 2.0,
+  "adaptive_share": 0.01,
+  "warm_up": {
+    "India": {
+      "centre": 0.42835441468251645,
+      "s0": 0.6714532959474809
+    },
+    "US": {
+      "centre": 0.5315868771751036,
+      "s0": 1.2962930895737041
+    }
+  },
+  "R4_archive_source_sha256": "d66e30143829e9d00a794c766460b2bd6193127fe08aaf63ddcafd65356ff6fb",
+  "inputs_sha256": {
+    "data/processed/India_Final.csv": "9112ffe70ddc7babd6c34e23685b8de3450f8fcf20cb215082d56e007081341e",
+    "data/processed/US_Final.csv": "afb2c1c61944c3af108208f493899b2fcdd075bfbd458ef73e8b87ab6bfcced8",
+    "results/viqblend/inputs/India_base_21_1.csv": "865d9ebc92710aa7440a05e3e8a3cc9f22b004ee8b6efde3bbcd3f8a59f3df55",
+    "results/viqblend/inputs/India_base_21_1.json": "e31a93e9452044c2b45abd3f02711b4f9f07888cbc166f42d93e8ed898669b65",
+    "results/viqblend/inputs/India_base_audit.json": "1ce07428afa68fc385994e886590586c1bfe3877e44f7ac05d5ff75ad70d18c5",
+    "results/viqblend/inputs/India_base_forecasts.csv": "6c3609c927b3f4979832e923aa9af126a8ac0c1d397a62f6be11cba58a2a353f",
+    "results/viqblend/inputs/India_eligible_inputs.csv": "5984ca037a5572f568692689671d3b03a0ddb6c3d858c08ca89fe6581ea4f81a",
+    "results/viqblend/inputs/R4.csv": "ab5b57f6572c4dc4d4613aa4fafe7eae923188bb9085819f97ef80ff86cdb5b5",
+    "results/viqblend/inputs/US_base_21_1.csv": "fc036779a366d2d1b6f6f3315e0590c8ac750c53101822fc94b2c7988fae7f41",
+    "results/viqblend/inputs/US_base_21_1.json": "6ab3f33782fabe1c2f64b5c8ed89dcc40d35871bd34080f2ecd34a40b960a134",
+    "results/viqblend/inputs/US_base_audit.json": "780735820e4f509a4c0cfd2fe008064fe1002167f14eb902f56c43b33e543963",
+    "results/viqblend/inputs/US_base_forecasts.csv": "79ec9a819a902a2c1fb85a0d6e8cbe2a6d82dcf21bf5fe03b6c60c329facef26",
+    "results/viqblend/inputs/US_eligible_inputs.csv": "9e67fa2727b4239f2445a0c36402c2dd9da9b722fbac15469da21760ad284ae9"
+  },
+  "reference_forecasts_sha256": "2c3975a797a5fd61e57256d6325befa1946148623abefb90639b45eb8731de9a"
+}

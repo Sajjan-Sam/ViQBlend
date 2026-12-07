@@ -1,0 +1,34 @@
+{
+  "india_inputs_sha256": "94314fa676c302b3a1d5acb4c735cfb0027e484c9feceb9c8c87abc2d582ada3",
+  "india_historical_runner_sha256": "53bd8a8e85d1e810ca22d80fab57f6a19144067397d8d51795d09002c874c221",
+  "india_source_files_sha256": {
+    "0.05": {
+      "India_daily_forecasts.csv": "d974d23ff7f67f195006f2b17c603775b85f85387046286324a40c66e97cb8d0",
+      "India_settings.json": "bd9d63f16b4c521b600ee22ee64dc91fe8df080b08bcabeb410af6f3112d3d13",
+      "India_validation_grid.csv": "c009734f65e52268f324462d00628fa3d242cb9748d9fa38096ea89a1f5ac3a6"
+    },
+    "0.01": {
+      "India_daily_forecasts.csv": "d2d1baf8e067b9533c4853ccf1eac9976bf07c6cff4627661791c5cd885788ce",
+      "India_settings.json": "56ed940d30431bea26fbe3c693263a7bf0212778e16d283132eebef680404217",
+      "India_validation_grid.csv": "2b496da723069d332177fce32cc501a6298ba11f8ac7373b014512ad1c06a762"
+    }
+  },
+  "us_inputs_sha256": "afb2c1c61944c3af108208f493899b2fcdd075bfbd458ef73e8b87ab6bfcced8",
+  "us_sources": {
+    "original": "results/daily_forecasts.csv",
+    "GJR_controls": "results/robustness_forecasts.csv"
+  },
+  "paths_relative_to_historical_workspace": true,
+  "india_runs": "backfilled_india_replays",
+  "india_selection": "minimum mean validation pinball, legacy grid",
+  "regression": "India R4 path from separately refitted archived backfilled replay inputs",
+  "paired_intervals": {
+    "block_lengths": [
+      10,
+      20,
+      40
+    ],
+    "resamples": 2000,
+    "seed": 20261201
+  }
+}

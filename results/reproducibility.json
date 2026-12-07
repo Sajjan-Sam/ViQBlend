@@ -1,0 +1,157 @@
+{
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.14.1",
+    "statsmodels": "0.14.2",
+    "arch": "9.0.0",
+    "matplotlib": "3.9.2",
+    "scikit-learn": "1.5.1",
+    "sklearn-quantile": "0.0.32",
+    "skranger": "0.8.0",
+    "torch": "2.15.0+cpu",
+    "salesforce-merlion": "2.0.4",
+    "conformalopt": "0.1.0",
+    "cvxpy": "1.6.5",
+    "pytest": "7.4.4",
+    "requests": "2.32.3"
+  },
+  "repositories": {
+    "COP": {
+      "repository": "https://github.com/creator-xi/Conformal-Optimistic-Prediction",
+      "commit": "a41c0dcadc10979d8521ab9b5b8f3d460807d883"
+    },
+    "SAOCP": {
+      "repository": "https://github.com/salesforce/online_conformal",
+      "commit": "95790a9b9e4061166e6d7a8a13282e019b1a8663"
+    },
+    "ECI": {
+      "repository": "https://github.com/creator-xi/Error-quantified-Conformal-Inference",
+      "commit": "05086e774e9c8836cae299774549abda14b0a290"
+    },
+    "PID": {
+      "repository": "https://github.com/aangelopoulos/conformal-time-series",
+      "commit": "b729c3f5ff633bfc43f0f7ca08199b549c2573ac"
+    },
+    "SPCI": {
+      "repository": "https://github.com/hamrel-cxu/SPCI-code",
+      "commit": "d598dd32099402bc1b6d636f471a155001c0e54e"
+    },
+    "CPTC": {
+      "repository": "https://github.com/Rose-STL-Lab/CPTC",
+      "commit": "f6925bf42ba38d239bb2f207594b27c4b8ba4b5b"
+    },
+    "ConformalOpt": {
+      "repository": "https://github.com/chrismohrii/conformalopt-experiments",
+      "commit": "940dd5a1e1c2db9ad5402af95b11160fd79bf3d8"
+    },
+    "DtACI": {
+      "repository": "https://github.com/isgibbs/DtACI",
+      "commit": "1288af7929c7d5c741735f4194272e9b3d9ffb39"
+    }
+  },
+  "python": "3.12.7",
+  "platform": "Linux-6.8.0-59-generic-x86_64-with-glibc2.35",
+  "machine": "x86_64",
+  "logical_cpus": 112,
+  "source_hashes": {
+    "data/processed/India_Final.csv": "9112ffe70ddc7babd6c34e23685b8de3450f8fcf20cb215082d56e007081341e",
+    "data/processed/US_Final.csv": "afb2c1c61944c3af108208f493899b2fcdd075bfbd458ef73e8b87ab6bfcced8"
+  },
+  "seed": 20261201,
+  "source_notes": "All market input recovery used official NSE daily archives. Secondary ZIP excluded.",
+  "example_outputs": [
+    "SPCI_author_example.csv",
+    "PID_author_example.json",
+    "CPTC_author_example.json",
+    "core_examples.json",
+    "DtACI_author_example.csv"
+  ],
+  "limitations": [
+    "Shortened Indian complete-signal warm-up; 1099 early VIX closes remain missing",
+    "B1\u2013B8 are explicitly documented matched signed-score adaptations, not full original pipeline replications",
+    "B4 author R implementation checked on one simulation trial per regime; full notebook and figures outside the audit",
+    "B9 undefined and exact prior clipped M1 implementation missing",
+    "504-session VIX sensitivity has no eligible Indian warm-up"
+  ],
+  "PID_source_snapshot": {
+    "repo": "https://github.com/aangelopoulos/conformal-time-series",
+    "commit": "b729c3f5ff633bfc43f0f7ca08199b549c2573ac",
+    "files": [
+      {
+        "path": "core/methods.py",
+        "sha256": "8aad182d6ec3bc16c4e632012b6f259b8e4a89722efbe4a1df576054278f6fa6"
+      },
+      {
+        "path": "core/synthetic_scores.py",
+        "sha256": "18a4b6671fd0321265212aff401df1b1efe2e6e89d86e65bc0ac832fbc62827c"
+      },
+      {
+        "path": "core/ar.py",
+        "sha256": "48ed298bdbb5123074b8c5a261600d7451552bdc59c378c9431674ebdb548603"
+      },
+      {
+        "path": "README.md",
+        "sha256": "bd7643451acdc751931496c2409fb4d288e6c59f8fbb5f918c2c4232b997c7d4"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "ef3c1a27540ae1a133179415bbfb7ca08f3ae5045dbb86bd870be2a1519d3783"
+      },
+      {
+        "path": "tests/configs/stationary.yaml",
+        "sha256": "6c4d7410f4569568e4c3712cd2928560e34f02b7546ec85f88be638e47dd2e3a"
+      }
+    ]
+  },
+  "initial_GARCH_fitting_stack": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "arch": "9.0.0"
+  },
+  "base_reproduction": "Exact archived-parameter causal replay; fresh optimization drift is recorded, not claimed bitwise identical",
+  "baseline_papers": {
+    "B1": {
+      "title": "Sequential Predictive Conformal Inference for Time Series",
+      "url": "https://proceedings.mlr.press/v202/xu23r.html",
+      "selected_algorithm": "SPCI signed-score conditional QRF"
+    },
+    "B2": {
+      "title": "Improved Online Conformal Prediction via Strongly Adaptive Online Learning",
+      "url": "https://proceedings.mlr.press/v202/bhatnagar23a.html",
+      "selected_algorithm": "SAOCP projected signed-score adapter"
+    },
+    "B3": {
+      "title": "Conformal PID Control for Time Series Prediction",
+      "url": "https://arxiv.org/abs/2307.16895",
+      "selected_algorithm": "PID with Theta scorecaster"
+    },
+    "B4": {
+      "title": "Conformal Inference for Online Prediction with Arbitrary Distribution Shifts",
+      "url": "https://jmlr.org/papers/v25/22-1218.html",
+      "selected_algorithm": "deterministic-mean DtACI port"
+    },
+    "B5": {
+      "title": "Error-quantified Conformal Inference for Time Series",
+      "url": "https://arxiv.org/abs/2502.00818",
+      "selected_algorithm": "author ECI engine"
+    },
+    "B6": {
+      "title": "Conformal Prediction for Time-series Forecasting with Change Points",
+      "url": "https://arxiv.org/abs/2509.02844",
+      "selected_algorithm": "signed CPTC with frozen warm-up GMM states"
+    },
+    "B7": {
+      "title": "Online Conformal Prediction via Online Optimization",
+      "url": "https://proceedings.mlr.press/v267/areces25a.html",
+      "selected_algorithm": "ConformalPredictor linear fixed-rate tracker"
+    },
+    "B8": {
+      "title": "Distribution-informed Online Conformal Prediction",
+      "url": "https://arxiv.org/abs/2512.07770",
+      "selected_algorithm": "author COP engine"
+    }
+  },
+  "local_author_source_note": "The PID Git checkout uses the pinned commit. Large ancillary Git LFS objects may be represented by Git pointer files. The verified PID_source snapshot supplies the executed B3 methods."
+}

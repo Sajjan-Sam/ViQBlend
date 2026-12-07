@@ -1,0 +1,609 @@
+market,alpha,model_id,parameters,validation_pinball,validation_breaches,validation_N,selected,split,configuration_type
+India,0.050000000000000003,IV_t_feedback,"{""rate"": 0.025}",0.087206301941912201,27,491,True,original,validation grid
+India,0.050000000000000003,IV_t_feedback,"{""rate"": 0.05}",0.08752045024419472,28,491,False,original,validation grid
+India,0.050000000000000003,GJR_FHS,"{""window"": 504}",0.08269788387938859,31,491,False,original,validation grid
+India,0.050000000000000003,GJR_FHS,"{""window"": 1260}",0.082413431409292193,26,491,True,original,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.082716396311375229,31,491,False,original,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.082917521246998124,32,491,False,original,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.082363820774605148,25,491,True,original,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.082405965514256607,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.082322069216813717,27,491,True,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.082668827078808738,27,491,False,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.083655932575700989,24,491,False,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.083493054812925294,24,491,False,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.085042445113954368,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.088568758825052926,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.11492804866364828,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.11434115559117379,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.084115355355573351,27,491,True,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.084262267563536691,27,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.084412414614100206,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.084184464852544119,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.085954208160743714,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.085344436112031949,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.11504750368073755,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.10995939743717136,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.084245141753734321,28,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.084249473722363924,28,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.084253805690993527,28,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.084262469628252706,28,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.084305762899136619,27,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.084098089867162121,27,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.084098180479863241,27,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.084098271092564333,27,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.084098452317966532,27,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.084078953418995239,28,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.085071041985993107,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.085061306922817659,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.085051571859642197,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.085032101733291302,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.08499316148058951,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.085479130850157667,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.08544556507931253,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.085411999308467379,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.085434315542327055,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.085298649291118439,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.086234675842714228,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.086946138120971808,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.086840026690916117,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.086627803830804734,26,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.083955464854699541,25,491,True,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.087508614630938161,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.087340790306445565,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.087172965981952968,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.087685357993777011,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.086832906674218127,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.1084769681814156,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.10315322878520873,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.09942956795602359,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.10082513576477889,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.10539733951885724,24,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.11200468432648214,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.10713860756394585,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.1015938358717836,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.10174686783240861,25,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.10688336291830937,24,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.093224015689827647,32,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.086734001635558694,31,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.089123096275504257,17,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.084323976277389343,24,491,True,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.08626813016656186,23,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.088255340482621042,23,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.090864793876140965,23,491,False,original,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.093266802584340225,23,491,False,original,validation grid
+India,0.01,IV_t_feedback,"{""rate"": 0.025}",0.023814741192468642,4,491,True,original,validation grid
+India,0.01,IV_t_feedback,"{""rate"": 0.05}",0.023854700941500169,4,491,False,original,validation grid
+India,0.01,GJR_FHS,"{""window"": 504}",0.021840717497390378,7,491,True,original,validation grid
+India,0.01,GJR_FHS,"{""window"": 1260}",0.022460460911601789,2,491,False,original,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.021872158216529877,3,491,False,original,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.021794644258574667,4,491,True,original,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.022972580754988557,2,491,False,original,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.022803868909543376,2,491,False,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.022564490346767774,2,491,False,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.022644502735500876,2,491,False,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.022216769192068914,4,491,True,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.022480543751354391,4,491,False,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.022836005831396982,5,491,False,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.023717594107452895,5,491,False,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.031573746402861987,5,491,False,original,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.032205821743398186,5,491,False,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.022751764728397187,2,491,False,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.022343263484326071,2,491,True,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.022915272788196751,5,491,False,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.022548318720221713,5,491,False,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.023597773567507026,6,491,False,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.023671304742420102,5,491,False,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.028182048366999366,6,491,False,original,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.03044948315365242,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.022799911945694917,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.022799709228943206,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.022799506512191495,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.022799101078688069,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.022798290211681217,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.022399794348768581,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.022399519626500039,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.022399244904231501,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.022398695459694428,2,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.022397596570620272,2,491,True,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.023133623113794445,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.023136965007850955,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.023140306901907458,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.023146990690020471,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.023160358266246496,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.02257959203838511,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.02257835727856667,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.02257712251874823,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.022574652999111353,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.022569713959837603,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.023762091098902465,6,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.023764160521654892,6,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.023766229944407316,6,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.02377036878991217,6,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.023778646480921876,6,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.023082697297996887,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.023079073409931566,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.023075449521866246,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.023068201745735609,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.023053706193474331,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.027934893695006992,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.028920420391257095,6,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.0283813148946917,6,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.027824063713163674,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.026262508815742176,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.02863393101541243,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.028401553202642166,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.027708084240458029,5,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.026887440178749316,4,491,False,original,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.028727239563631612,4,491,False,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.028215566922139237,11,491,False,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.022919453173943671,11,491,False,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.023320871583129295,3,491,False,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.02226557617091951,4,491,True,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.024094201375754697,4,491,False,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.02414384784074896,5,491,False,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.026162869607073182,3,491,False,original,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.028528136037914677,4,491,False,original,validation grid
+US,0.050000000000000003,IV_t_feedback,"{""rate"": 0.025}",0.13416190850469489,5,128,True,original,validation grid
+US,0.050000000000000003,IV_t_feedback,"{""rate"": 0.05}",0.13569366108124195,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_FHS,"{""window"": 504}",0.1400789408181323,4,128,True,original,validation grid
+US,0.050000000000000003,GJR_FHS,"{""window"": 1260}",0.1400789408181323,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.13935499362679615,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.13915267289216096,5,128,True,original,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.13935499362679615,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.13915267289216096,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.13881774715746356,6,128,True,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.13943596788209794,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.15197343454893503,7,128,False,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.15092235148086247,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.16204777246714502,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.16099351965300712,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.30135574624841444,7,128,False,original,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.2634259318400059,7,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.13258342747876978,4,128,True,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.13367607028022604,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.14327276818136359,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.14076860139125941,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.15934305929244985,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.15562440650421894,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.24142941764345285,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.25115296528604603,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.13272589642989568,4,128,True,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.13272696390148955,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.13272803137308345,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.13273016631627121,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.13273443620264677,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.13393158076729045,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.13393318699660064,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.13393479322591084,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.13393800568453126,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.13394443060177208,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.14133439342795504,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.14127319069679528,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.14121198796563555,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.14108958250331602,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.14084477157867706,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.13955605782366562,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.13948216277339021,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.13940826772311476,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.14320507486220618,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.1426857843950611,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.15598010445268079,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.1555486299486106,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.15511715544454041,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.15425420643639998,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.15252830842011919,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.14670608192145268,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.14637897334453825,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.14605186476762388,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.15072483586362764,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.14823530033667603,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.21528879208054708,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.20828328092670861,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.18859380647715604,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.13873313846563959,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.20841470792836331,7,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.22982946225622333,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.20858378028651903,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.17077989666500007,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.16365842540499448,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.22234554056350725,6,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.17521247794048764,17,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.14085408283342432,16,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.14510288832911963,5,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.13148742767402416,4,128,True,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.1466530817373641,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.14193894096028767,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.15362934164274855,4,128,False,original,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.14455699969167535,5,128,False,original,validation grid
+US,0.01,IV_t_feedback,"{""rate"": 0.025}",0.03959644183325628,2,128,False,original,validation grid
+US,0.01,IV_t_feedback,"{""rate"": 0.05}",0.039143611763515898,1,128,True,original,validation grid
+US,0.01,GJR_FHS,"{""window"": 504}",0.050344286230849841,1,128,True,original,validation grid
+US,0.01,GJR_FHS,"{""window"": 1260}",0.050344286230849841,1,128,False,original,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.052461352647311693,1,128,False,original,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.052218289194977195,1,128,True,original,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.052461352647311693,1,128,False,original,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.052218289194977195,1,128,False,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.049265351267817448,2,128,True,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.049271722513172647,2,128,False,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.051648838133648955,1,128,False,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.051659826770417153,1,128,False,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.053518856444828566,1,128,False,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.053544304278205335,1,128,False,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.089021357854444955,1,128,False,original,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.089409908738116328,1,128,False,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.042574747944884354,1,128,True,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.042587746800060389,1,128,False,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.045660298185817273,1,128,False,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.045606241276027734,1,128,False,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.047471852101815454,1,128,False,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.047364774894804534,1,128,False,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.0764239538929124,1,128,False,original,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.07634296564228063,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.042672905380689283,1,128,True,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.042674747557211026,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.042676589733732756,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.042680274086776236,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.042687642792863204,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.042700822041134637,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.042701650580221372,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.042702479119308114,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.042704136197481583,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.04270745035382853,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.046043873936751148,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.046050670917119535,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.046057467897487922,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.046071061858224696,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.046098249779698244,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.044691135982429422,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.044692442380540917,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.044693748778652398,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.04469636157487538,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.044701587167321345,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.048220523138566035,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.048234117099302809,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.048247711060039583,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.048274898981513124,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.048329274824460214,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.048237045615865462,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.048244091934040195,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.048251138252214935,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.048265230888564409,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.048293416161263363,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.074792174236183451,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.07471432065218242,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.074636467068181389,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.074480759900179327,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.072204925163290606,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.059327477254930837,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.059153090646354149,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.058978704037777441,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.058629930820624038,1,128,False,original,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.057932384386317232,1,128,False,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.0767823309830101,9,128,False,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.052393014086354654,5,128,False,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.04738605139620812,1,128,False,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.044272376983012701,1,128,True,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.050699981112014382,1,128,False,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.049659204757177999,1,128,False,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.054566787118153,1,128,False,original,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.05582558727453589,1,128,False,original,validation grid
+India,0.050000000000000003,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+India,0.050000000000000003,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,original,fixed specification
+India,0.050000000000000003,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+India,0.050000000000000003,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,original,fixed specification
+India,0.01,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+India,0.01,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,original,fixed specification
+India,0.01,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+India,0.01,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,original,fixed specification
+US,0.050000000000000003,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+US,0.050000000000000003,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,original,fixed specification
+US,0.050000000000000003,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+US,0.050000000000000003,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,original,fixed specification
+US,0.01,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+US,0.01,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,original,fixed specification
+US,0.01,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,original,fixed specification
+US,0.01,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,original,fixed specification
+India,0.050000000000000003,IV_t_feedback,"{""rate"": 0.025}",0.087206313752324113,27,491,True,matched,validation grid
+India,0.050000000000000003,IV_t_feedback,"{""rate"": 0.05}",0.087520462139830266,28,491,False,matched,validation grid
+India,0.050000000000000003,GJR_FHS,"{""window"": 504}",0.08269788387938859,31,491,False,matched,validation grid
+India,0.050000000000000003,GJR_FHS,"{""window"": 1260}",0.082413431409292193,26,491,True,matched,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.082716396311375229,31,491,False,matched,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.082917521246998124,32,491,False,matched,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.082363820774605148,25,491,True,matched,validation grid
+India,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.082405965514256607,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.082322069216813717,27,491,True,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.082668827078808738,27,491,False,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.083655932575700989,24,491,False,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.083493054812925294,24,491,False,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.085042445113954368,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.088568758825052926,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.11492804866364828,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.11434115559117379,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.084115355355573351,27,491,True,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.084262267563536691,27,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.084412414614100206,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.084184464852544119,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.085954208160743714,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.085344436112031949,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.11504750368073755,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.10995939743717136,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.084245141753734321,28,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.084249473722363924,28,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.084253805690993527,28,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.084262469628252706,28,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.084305762899136619,27,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.084098089867162121,27,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.084098180479863241,27,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.084098271092564333,27,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.084098452317966532,27,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.084078953418995239,28,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.085071041985993107,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.085061306922817659,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.085051571859642197,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.085032101733291302,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.08499316148058951,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.085479130850157667,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.08544556507931253,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.085411999308467379,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.085434315542327055,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.085298649291118439,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.086234675842714228,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.086946138120971808,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.086840026690916117,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.086627803830804734,26,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.083955464854699541,25,491,True,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.087508614630938161,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.087340790306445565,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.087172965981952968,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.087685357993777011,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.086832906674218127,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.1084769681814156,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.10315322878520873,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.09942956795602359,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.10082513576477889,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.10539733951885724,24,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.11200468432648214,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.10713860756394585,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.1015938358717836,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.10174686783240861,25,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.10688336291830937,24,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.093224015689827647,32,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.086734001635558694,31,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.089123096275504257,17,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.084323976277389343,24,491,True,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.08626813016656186,23,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.088255340482621042,23,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.090864793876140965,23,491,False,matched,validation grid
+India,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.093266802584340225,23,491,False,matched,validation grid
+India,0.01,IV_t_feedback,"{""rate"": 0.025}",0.02381474018990969,4,491,True,matched,validation grid
+India,0.01,IV_t_feedback,"{""rate"": 0.05}",0.023854699985091109,4,491,False,matched,validation grid
+India,0.01,GJR_FHS,"{""window"": 504}",0.021840717497390378,7,491,True,matched,validation grid
+India,0.01,GJR_FHS,"{""window"": 1260}",0.022460460911601789,2,491,False,matched,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.021872158216529877,3,491,False,matched,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.021794644258574667,4,491,True,matched,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.022972580754988557,2,491,False,matched,validation grid
+India,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.022803868909543376,2,491,False,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.022564490346767774,2,491,False,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.022644502735500876,2,491,False,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.022216769192068914,4,491,True,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.022480543751354391,4,491,False,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.022836005831396982,5,491,False,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.023717594107452895,5,491,False,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.031573746402861987,5,491,False,matched,validation grid
+India,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.032205821743398186,5,491,False,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.022751764728397187,2,491,False,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.022343263484326071,2,491,True,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.022915272788196751,5,491,False,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.022548318720221713,5,491,False,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.023597773567507026,6,491,False,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.023671304742420102,5,491,False,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.028182048366999366,6,491,False,matched,validation grid
+India,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.03044948315365242,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.022799911945694917,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.022799709228943206,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.022799506512191495,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.022799101078688069,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.022798290211681217,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.022399794348768581,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.022399519626500039,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.022399244904231501,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.022398695459694428,2,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.022397596570620272,2,491,True,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.023133623113794445,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.023136965007850955,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.023140306901907458,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.023146990690020471,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.023160358266246496,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.02257959203838511,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.02257835727856667,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.02257712251874823,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.022574652999111353,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.022569713959837603,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.023762091098902465,6,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.023764160521654892,6,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.023766229944407316,6,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.02377036878991217,6,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.023778646480921876,6,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.023082697297996887,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.023079073409931566,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.023075449521866246,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.023068201745735609,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.023053706193474331,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.027934893695006992,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.028920420391257095,6,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.0283813148946917,6,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.027824063713163674,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.026262508815742176,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.02863393101541243,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.028401553202642166,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.027708084240458029,5,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.026887440178749316,4,491,False,matched,validation grid
+India,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.028727239563631612,4,491,False,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.028215566922139237,11,491,False,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.022919453173943671,11,491,False,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.023320871583129295,3,491,False,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.02226557617091951,4,491,True,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.024094201375754697,4,491,False,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.02414384784074896,5,491,False,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.026162869607073182,3,491,False,matched,validation grid
+India,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.028528136037914677,4,491,False,matched,validation grid
+US,0.050000000000000003,IV_t_feedback,"{""rate"": 0.025}",0.11500226280037856,34,503,False,matched,validation grid
+US,0.050000000000000003,IV_t_feedback,"{""rate"": 0.05}",0.11456548856838805,31,503,True,matched,validation grid
+US,0.050000000000000003,GJR_FHS,"{""window"": 504}",0.11357588266523684,36,503,False,matched,validation grid
+US,0.050000000000000003,GJR_FHS,"{""window"": 1260}",0.11045588843881736,28,503,True,matched,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.11232965847708637,34,503,False,matched,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.11237308954047627,34,503,False,matched,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.11045813671716767,28,503,True,matched,validation grid
+US,0.050000000000000003,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.11052365117465555,29,503,False,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.11264985979423786,32,503,True,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.11266912895852575,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.11591270488818288,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.11751850335951085,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.12061514953794666,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.12507725897463048,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.15800723215456011,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.16800000054192785,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.11365446770455562,31,503,True,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.1141098319917742,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.11528140923640279,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.11558618480595514,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.11737392454740427,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.11817575685471624,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.14635958403407817,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.16009997177034294,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.11351337252621946,31,503,True,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.11351627742464547,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.11351918232307144,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.11352499211992345,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.11353661171362743,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.11374653709009845,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.11374629590450731,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.1137460547189162,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.11374557234773394,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.11374460760536945,31,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.11488276819665282,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.11488867611859797,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.11489458404054315,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.11490639988443344,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.11493939707223698,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.11558472720196247,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.11555911590055962,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.11553350459915676,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.11443741538423179,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.11538134121785125,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.1173649156304596,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.11729617663373498,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.11722743763701035,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.1171883230130135,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.11710621475348025,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.11527982889455188,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.11514748286346066,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.11501513683236946,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.11672263101714822,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.11813035680559425,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.13939867976736098,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.13603707367991932,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.13594554323755206,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.12865103258981528,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.14298309328917511,27,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.14923222380420509,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.148708489361499,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.14568567383676295,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.14314025987301518,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.14561176344166868,26,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.12168785439778933,37,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.12056203815741845,41,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.11380297530982708,22,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.11219192911343405,27,503,True,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.11396540388396625,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.11635181472357604,25,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.11834897179930025,27,503,False,matched,validation grid
+US,0.050000000000000003,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.12480115642951764,25,503,False,matched,validation grid
+US,0.01,IV_t_feedback,"{""rate"": 0.025}",0.035342320279276883,10,503,False,matched,validation grid
+US,0.01,IV_t_feedback,"{""rate"": 0.05}",0.034941299971049805,8,503,True,matched,validation grid
+US,0.01,GJR_FHS,"{""window"": 504}",0.035567144435462772,6,503,False,matched,validation grid
+US,0.01,GJR_FHS,"{""window"": 1260}",0.034575243029826334,8,503,True,matched,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 504}",0.033898784068583973,7,503,False,matched,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 504}",0.034169952771565419,7,503,False,matched,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.85, ""window"": 1260}",0.033216369960763256,7,503,True,matched,validation grid
+US,0.01,GJR_EVT,"{""threshold_quantile"": 0.9, ""window"": 1260}",0.033394651800307248,8,503,False,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 100}",0.034580314498488689,9,503,False,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.01, ""window"": 252}",0.034022953959298829,8,503,True,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 100}",0.034649313973853964,6,503,False,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.05, ""window"": 252}",0.03427596500894646,5,503,False,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 100}",0.036148750162654543,6,503,False,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.1, ""window"": 252}",0.036497222796218851,5,503,False,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 100}",0.043571954480019208,5,503,False,matched,validation grid
+US,0.01,GJR_ECI,"{""lr"": 0.5, ""window"": 252}",0.04793100000623797,5,503,False,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 100}",0.035262048382288608,9,503,False,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.01, ""window"": 252}",0.035071853147025892,9,503,False,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 100}",0.035791312634084221,7,503,False,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.05, ""window"": 252}",0.034932413041172526,6,503,True,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 100}",0.035930029058582343,6,503,False,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.1, ""window"": 252}",0.036671176020671208,6,503,False,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 100}",0.039236330924731978,5,503,False,matched,validation grid
+US,0.01,GJR_IV_ECI,"{""lr"": 0.5, ""window"": 252}",0.044627782521753617,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 100}",0.03547792540576386,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 100}",0.03547873879273334,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 100}",0.035479552179702813,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 100}",0.035481178953641765,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 100}",0.035484432501519676,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.0, ""window"": 252}",0.035280061364041007,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.25, ""window"": 252}",0.035279952823049694,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 0.5, ""window"": 252}",0.035279844282058395,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 1.0, ""window"": 252}",0.035279627200075776,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.01, ""scale"": 2.0, ""window"": 252}",0.035279193036110559,9,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 100}",0.035833572555005778,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 100}",0.035835245501653533,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 100}",0.035836918448301287,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 100}",0.035840264341596796,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 100}",0.035846956128187821,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.0, ""window"": 252}",0.035212504465812207,6,503,True,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.25, ""window"": 252}",0.035212507095118216,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 0.5, ""window"": 252}",0.035212509724424211,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 1.0, ""window"": 252}",0.035212514983036222,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.05, ""scale"": 2.0, ""window"": 252}",0.03521252550026021,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 100}",0.037780792554525919,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 100}",0.037784117877144655,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 100}",0.03778744319976339,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 100}",0.037794093845000855,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 100}",0.037807395135475791,7,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.0, ""window"": 252}",0.036859216600088555,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.25, ""window"": 252}",0.036858506363793841,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 0.5, ""window"": 252}",0.036857796127499134,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 1.0, ""window"": 252}",0.03685637565490972,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.1, ""scale"": 2.0, ""window"": 252}",0.036853534709730899,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 100}",0.041074405121342521,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 100}",0.040958532591160599,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 100}",0.040842660060978669,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 100}",0.040610915000614811,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 100}",0.036777155593839747,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.0, ""window"": 252}",0.042424119254235768,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.25, ""window"": 252}",0.041532147487823252,6,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 0.5, ""window"": 252}",0.04189921990039621,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 1.0, ""window"": 252}",0.041545560062114982,5,503,False,matched,validation grid
+US,0.01,GJR_IV_COP_tuned,"{""lr"": 0.5, ""scale"": 2.0, ""window"": 252}",0.043263088441239932,5,503,False,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 1}",0.043670096623540988,19,503,False,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.001, ""p_order"": 2}",0.044395977539362065,20,503,False,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 1}",0.034836308903005854,11,503,True,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.01, ""p_order"": 2}",0.035263357750558541,8,503,False,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 1}",0.035455288234313515,6,503,False,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.05, ""p_order"": 2}",0.038074781110550078,6,503,False,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 1}",0.038274114427027835,5,503,False,matched,validation grid
+US,0.01,GJR_IV_LQT_VIX,"{""lr"": 0.1, ""p_order"": 2}",0.03702079163921513,5,503,False,matched,validation grid
+India,0.050000000000000003,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+India,0.050000000000000003,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,matched,fixed specification
+India,0.050000000000000003,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+India,0.050000000000000003,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,matched,fixed specification
+India,0.01,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+India,0.01,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,matched,fixed specification
+India,0.01,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+India,0.01,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,matched,fixed specification
+US,0.050000000000000003,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+US,0.050000000000000003,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,matched,fixed specification
+US,0.050000000000000003,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+US,0.050000000000000003,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,matched,fixed specification
+US,0.01,CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+US,0.01,GJR_IV_t,"{""base"": ""Student-t GJR-GARCH"", ""temperature"": 10, ""variance_min_history"": 126, ""variance_window"": 504, ""vix_fractions"": [0, 0.25, 0.5, 0.75, 1]}",,,,True,matched,fixed specification
+US,0.01,IV_CAViaR,"{""features"": [""intercept"", ""absolute_lag_loss"", ""lag_vix / sqrt(252)""], ""min_history"": 504, ""persistence_profile"": [0.25, 0.5, 0.75, 0.9, 0.97], ""refit"": 21, ""seed_window"": 126, ""window"": 1260}",,,,True,matched,fixed specification
+US,0.01,R4_levels,"{""features"": [""intercept"", ""lag_vix"", ""RV_21""], ""min_history"": 504, ""refit"": 21}",,,,True,matched,fixed specification

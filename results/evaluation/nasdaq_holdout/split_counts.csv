@@ -1,0 +1,4 @@
+market,split,first,last,closes,returns,missing_vix
+Nasdaq100,Train,2010-01-04,2017-12-29,2013,2012,0
+Nasdaq100,Validation,2018-01-02,2019-12-31,503,503,0
+Nasdaq100,Test,2020-01-02,2025-12-31,1508,1508,0

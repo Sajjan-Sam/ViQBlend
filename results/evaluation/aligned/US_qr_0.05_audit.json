@@ -1,0 +1,2324 @@
+{
+  "runtime_seconds": 2.5246348828077316,
+  "fits": [
+    {
+      "date": "2012-02-03",
+      "fit_last_date": "2012-02-02",
+      "fit_n": 504,
+      "warnings": [],
+      "iterations": 48,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.153875913441652,
+        1.8637934295319951,
+        0.37543969360527285
+      ]
+    },
+    {
+      "date": "2012-03-06",
+      "fit_last_date": "2012-03-05",
+      "fit_n": 525,
+      "warnings": [],
+      "iterations": 186,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -2.592037721514316,
+        1.1983034931445218,
+        0.8310246312271374
+      ]
+    },
+    {
+      "date": "2012-04-04",
+      "fit_last_date": "2012-04-03",
+      "fit_n": 546,
+      "warnings": [],
+      "iterations": 64,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.198125154882064,
+        1.8708768859231668,
+        0.38710217006934045
+      ]
+    },
+    {
+      "date": "2012-05-04",
+      "fit_last_date": "2012-05-03",
+      "fit_n": 567,
+      "warnings": [],
+      "iterations": 58,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.1981294188669835,
+        1.8708786293055937,
+        0.3871012579220974
+      ]
+    },
+    {
+      "date": "2012-06-05",
+      "fit_last_date": "2012-06-04",
+      "fit_n": 588,
+      "warnings": [],
+      "iterations": 5042,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -6.261908483836123,
+        2.681249330787523,
+        0.10107662101569304
+      ]
+    },
+    {
+      "date": "2012-07-05",
+      "fit_last_date": "2012-07-03",
+      "fit_n": 609,
+      "warnings": [],
+      "iterations": 90,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.153879302600899,
+        1.8637945268716294,
+        0.37543954893155274
+      ]
+    },
+    {
+      "date": "2012-08-03",
+      "fit_last_date": "2012-08-02",
+      "fit_n": 630,
+      "warnings": [],
+      "iterations": 90,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.198130420304437,
+        1.870879094527595,
+        0.38710087763681145
+      ]
+    },
+    {
+      "date": "2012-09-04",
+      "fit_last_date": "2012-08-31",
+      "fit_n": 651,
+      "warnings": [],
+      "iterations": 87,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.112996814843427,
+        2.175972254217413,
+        0.35392275256845096
+      ]
+    },
+    {
+      "date": "2012-10-03",
+      "fit_last_date": "2012-10-02",
+      "fit_n": 672,
+      "warnings": [],
+      "iterations": 285,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.112969351099764,
+        2.1759614519494335,
+        0.3539264932690003
+      ]
+    },
+    {
+      "date": "2012-11-05",
+      "fit_last_date": "2012-11-02",
+      "fit_n": 693,
+      "warnings": [],
+      "iterations": 135,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.198130276711254,
+        1.8708790439118843,
+        0.38710084996583305
+      ]
+    },
+    {
+      "date": "2012-12-05",
+      "fit_last_date": "2012-12-04",
+      "fit_n": 714,
+      "warnings": [],
+      "iterations": 163,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.725192326740853,
+        2.1070950904593246,
+        0.21386514722439642
+      ]
+    },
+    {
+      "date": "2013-01-07",
+      "fit_last_date": "2013-01-04",
+      "fit_n": 735,
+      "warnings": [],
+      "iterations": 265,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.470749228726163,
+        1.9850422198401247,
+        0.311749278565685
+      ]
+    },
+    {
+      "date": "2013-02-06",
+      "fit_last_date": "2013-02-05",
+      "fit_n": 756,
+      "warnings": [],
+      "iterations": 179,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.43065828741328,
+        2.3660744798364703,
+        0.1570094711507295
+      ]
+    },
+    {
+      "date": "2013-03-08",
+      "fit_last_date": "2013-03-07",
+      "fit_n": 777,
+      "warnings": [],
+      "iterations": 77,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.725187821660256,
+        2.1070938314096566,
+        0.21386438568242738
+      ]
+    },
+    {
+      "date": "2013-04-09",
+      "fit_last_date": "2013-04-08",
+      "fit_n": 798,
+      "warnings": [],
+      "iterations": 128,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.504515180247154,
+        2.037291657740866,
+        0.22286855255549654
+      ]
+    },
+    {
+      "date": "2013-05-08",
+      "fit_last_date": "2013-05-07",
+      "fit_n": 819,
+      "warnings": [],
+      "iterations": 136,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.447786825053299,
+        2.0243185788660867,
+        0.21604097709655434
+      ]
+    },
+    {
+      "date": "2013-06-07",
+      "fit_last_date": "2013-06-06",
+      "fit_n": 840,
+      "warnings": [],
+      "iterations": 118,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.607331231897149,
+        2.099603931936656,
+        0.15425575390861468
+      ]
+    },
+    {
+      "date": "2013-07-09",
+      "fit_last_date": "2013-07-08",
+      "fit_n": 861,
+      "warnings": [],
+      "iterations": 59,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.607332049191768,
+        2.099604293254231,
+        0.15425544842267414
+      ]
+    },
+    {
+      "date": "2013-08-07",
+      "fit_last_date": "2013-08-06",
+      "fit_n": 882,
+      "warnings": [],
+      "iterations": 63,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.637009782848111,
+        2.1109532918099774,
+        0.1483047559172519
+      ]
+    },
+    {
+      "date": "2013-09-06",
+      "fit_last_date": "2013-09-05",
+      "fit_n": 903,
+      "warnings": [],
+      "iterations": 99,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.668577786429523,
+        2.1285043363568548,
+        0.13053801106707397
+      ]
+    },
+    {
+      "date": "2013-10-07",
+      "fit_last_date": "2013-10-04",
+      "fit_n": 924,
+      "warnings": [],
+      "iterations": 56,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.637009872026795,
+        2.110953386701084,
+        0.1483045226714097
+      ]
+    },
+    {
+      "date": "2013-11-05",
+      "fit_last_date": "2013-11-04",
+      "fit_n": 945,
+      "warnings": [],
+      "iterations": 71,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.800374778700217,
+        2.1734249815197444,
+        0.11554904248900755
+      ]
+    },
+    {
+      "date": "2013-12-05",
+      "fit_last_date": "2013-12-04",
+      "fit_n": 966,
+      "warnings": [],
+      "iterations": 110,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.800374278414154,
+        2.1734247192046894,
+        0.11554930191492474
+      ]
+    },
+    {
+      "date": "2014-01-07",
+      "fit_last_date": "2014-01-06",
+      "fit_n": 987,
+      "warnings": [],
+      "iterations": 75,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.800375058759926,
+        2.1734251197118937,
+        0.11554887722794405
+      ]
+    },
+    {
+      "date": "2014-02-06",
+      "fit_last_date": "2014-02-05",
+      "fit_n": 1008,
+      "warnings": [],
+      "iterations": 74,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.856325345700498,
+        2.232884129198169,
+        0.02487932626291922
+      ]
+    },
+    {
+      "date": "2014-03-10",
+      "fit_last_date": "2014-03-07",
+      "fit_n": 1029,
+      "warnings": [],
+      "iterations": 89,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.986184293353119,
+        2.2877709097487298,
+        -0.0120708204551363
+      ]
+    },
+    {
+      "date": "2014-04-08",
+      "fit_last_date": "2014-04-07",
+      "fit_n": 1050,
+      "warnings": [],
+      "iterations": 48,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.873917875566974,
+        2.253948949513102,
+        -0.0241870741237733
+      ]
+    },
+    {
+      "date": "2014-05-08",
+      "fit_last_date": "2014-05-07",
+      "fit_n": 1071,
+      "warnings": [],
+      "iterations": 44,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.873919526338227,
+        2.2539497606813086,
+        -0.024187833249499135
+      ]
+    },
+    {
+      "date": "2014-06-09",
+      "fit_last_date": "2014-06-06",
+      "fit_n": 1092,
+      "warnings": [],
+      "iterations": 406,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.907411714690852,
+        2.2724088544409824,
+        -0.042476979528373704
+      ]
+    },
+    {
+      "date": "2014-07-09",
+      "fit_last_date": "2014-07-08",
+      "fit_n": 1113,
+      "warnings": [],
+      "iterations": 88,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.627894613641502,
+        2.155469521250552,
+        0.036422672282924395
+      ]
+    },
+    {
+      "date": "2014-08-07",
+      "fit_last_date": "2014-08-06",
+      "fit_n": 1134,
+      "warnings": [],
+      "iterations": 226,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.314631464618287,
+        2.0300750273405583,
+        0.11359780944655995
+      ]
+    },
+    {
+      "date": "2014-09-08",
+      "fit_last_date": "2014-09-05",
+      "fit_n": 1155,
+      "warnings": [],
+      "iterations": 618,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.627902959437392,
+        2.1554740300080653,
+        0.036416221453237085
+      ]
+    },
+    {
+      "date": "2014-10-07",
+      "fit_last_date": "2014-10-06",
+      "fit_n": 1176,
+      "warnings": [],
+      "iterations": 217,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.650376457035691,
+        2.2004005303790564,
+        -0.09691578916135768
+      ]
+    },
+    {
+      "date": "2014-11-05",
+      "fit_last_date": "2014-11-04",
+      "fit_n": 1197,
+      "warnings": [],
+      "iterations": 169,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.45230293080067,
+        2.111650320044646,
+        -0.026980784241459332
+      ]
+    },
+    {
+      "date": "2014-12-05",
+      "fit_last_date": "2014-12-04",
+      "fit_n": 1218,
+      "warnings": [],
+      "iterations": 96,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.650383387059264,
+        2.200403449536452,
+        -0.09691736473018864
+      ]
+    },
+    {
+      "date": "2015-01-07",
+      "fit_last_date": "2015-01-06",
+      "fit_n": 1239,
+      "warnings": [],
+      "iterations": 84,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.650390645322659,
+        2.2004069535726103,
+        -0.0969200495972018
+      ]
+    },
+    {
+      "date": "2015-02-06",
+      "fit_last_date": "2015-02-05",
+      "fit_n": 1260,
+      "warnings": [],
+      "iterations": 76,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.612278725227043,
+        2.1850650484923335,
+        -0.09157319094276772
+      ]
+    },
+    {
+      "date": "2015-03-10",
+      "fit_last_date": "2015-03-09",
+      "fit_n": 1281,
+      "warnings": [],
+      "iterations": 74,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.813403992516555,
+        2.2759401077054804,
+        -0.16286039789025608
+      ]
+    },
+    {
+      "date": "2015-04-09",
+      "fit_last_date": "2015-04-08",
+      "fit_n": 1302,
+      "warnings": [],
+      "iterations": 69,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.673356126906981,
+        2.2240811721389093,
+        -0.15005276194565909
+      ]
+    },
+    {
+      "date": "2015-05-08",
+      "fit_last_date": "2015-05-07",
+      "fit_n": 1323,
+      "warnings": [],
+      "iterations": 168,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.342985799598409,
+        2.0966911468689773,
+        -0.10283328999051378
+      ]
+    },
+    {
+      "date": "2015-06-09",
+      "fit_last_date": "2015-06-08",
+      "fit_n": 1344,
+      "warnings": [],
+      "iterations": 119,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.342978901561196,
+        2.09668806677729,
+        -0.10283139552535658
+      ]
+    },
+    {
+      "date": "2015-07-09",
+      "fit_last_date": "2015-07-08",
+      "fit_n": 1365,
+      "warnings": [],
+      "iterations": 62,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.342984031549463,
+        2.0966906321369834,
+        -0.10283334531379751
+      ]
+    },
+    {
+      "date": "2015-08-07",
+      "fit_last_date": "2015-08-06",
+      "fit_n": 1386,
+      "warnings": [],
+      "iterations": 63,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.342978515303116,
+        2.09668814424748,
+        -0.10283174969433162
+      ]
+    },
+    {
+      "date": "2015-09-08",
+      "fit_last_date": "2015-09-04",
+      "fit_n": 1407,
+      "warnings": [],
+      "iterations": 96,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.044463454289257,
+        2.40762708336041,
+        -0.2358871917311376
+      ]
+    },
+    {
+      "date": "2015-10-07",
+      "fit_last_date": "2015-10-06",
+      "fit_n": 1428,
+      "warnings": [],
+      "iterations": 98,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.044465564484369,
+        2.4076280619655677,
+        -0.23588785255962108
+      ]
+    },
+    {
+      "date": "2015-11-05",
+      "fit_last_date": "2015-11-04",
+      "fit_n": 1449,
+      "warnings": [],
+      "iterations": 100,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.103114098625042,
+        2.4228566253703434,
+        -0.2339511943533381
+      ]
+    },
+    {
+      "date": "2015-12-07",
+      "fit_last_date": "2015-12-04",
+      "fit_n": 1470,
+      "warnings": [],
+      "iterations": 114,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.103113953918125,
+        2.422856553946758,
+        -0.23395115582916048
+      ]
+    },
+    {
+      "date": "2016-01-07",
+      "fit_last_date": "2016-01-06",
+      "fit_n": 1491,
+      "warnings": [],
+      "iterations": 509,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.044467838099678,
+        2.4076289469223866,
+        -0.23588818346809148
+      ]
+    },
+    {
+      "date": "2016-02-08",
+      "fit_last_date": "2016-02-05",
+      "fit_n": 1512,
+      "warnings": [],
+      "iterations": 55,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.1008645981751215,
+        2.4324040024686155,
+        -0.24542405467053285
+      ]
+    },
+    {
+      "date": "2016-03-09",
+      "fit_last_date": "2016-03-08",
+      "fit_n": 1533,
+      "warnings": [],
+      "iterations": 89,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.1008656598155255,
+        2.4324040322048717,
+        -0.24542378875052862
+      ]
+    },
+    {
+      "date": "2016-04-08",
+      "fit_last_date": "2016-04-07",
+      "fit_n": 1554,
+      "warnings": [],
+      "iterations": 99,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.100865553058526,
+        2.432404006743269,
+        -0.24542381483090026
+      ]
+    },
+    {
+      "date": "2016-05-09",
+      "fit_last_date": "2016-05-06",
+      "fit_n": 1575,
+      "warnings": [],
+      "iterations": 120,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.206156265241248,
+        2.462226033351726,
+        -0.244739782588681
+      ]
+    },
+    {
+      "date": "2016-06-08",
+      "fit_last_date": "2016-06-07",
+      "fit_n": 1596,
+      "warnings": [],
+      "iterations": 166,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.23570843589323,
+        2.470596250358014,
+        -0.24454779083835376
+      ]
+    },
+    {
+      "date": "2016-07-08",
+      "fit_last_date": "2016-07-07",
+      "fit_n": 1617,
+      "warnings": [],
+      "iterations": 103,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.2357090612382535,
+        2.470596542554688,
+        -0.24454796886531227
+      ]
+    },
+    {
+      "date": "2016-08-08",
+      "fit_last_date": "2016-08-05",
+      "fit_n": 1638,
+      "warnings": [],
+      "iterations": 294,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.317153501517794,
+        2.493664983639377,
+        -0.24401965806807624
+      ]
+    },
+    {
+      "date": "2016-09-07",
+      "fit_last_date": "2016-09-06",
+      "fit_n": 1659,
+      "warnings": [],
+      "iterations": 65,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.323832860978001,
+        2.49555658941712,
+        -0.24397587760273254
+      ]
+    },
+    {
+      "date": "2016-10-06",
+      "fit_last_date": "2016-10-05",
+      "fit_n": 1680,
+      "warnings": [],
+      "iterations": 470,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.206156281735161,
+        2.4622260002712153,
+        -0.2447397629396022
+      ]
+    },
+    {
+      "date": "2016-11-04",
+      "fit_last_date": "2016-11-03",
+      "fit_n": 1701,
+      "warnings": [],
+      "iterations": 80,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.103112637091442,
+        2.422856216589139,
+        -0.23395117679785216
+      ]
+    },
+    {
+      "date": "2016-12-06",
+      "fit_last_date": "2016-12-05",
+      "fit_n": 1722,
+      "warnings": [],
+      "iterations": 64,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.161224934036824,
+        2.4379453723027638,
+        -0.2320319672555513
+      ]
+    },
+    {
+      "date": "2017-01-06",
+      "fit_last_date": "2017-01-05",
+      "fit_n": 1743,
+      "warnings": [],
+      "iterations": 60,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.161224907236772,
+        2.4379453455011912,
+        -0.2320319443360006
+      ]
+    },
+    {
+      "date": "2017-02-07",
+      "fit_last_date": "2017-02-06",
+      "fit_n": 1764,
+      "warnings": [],
+      "iterations": 65,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.161224193199985,
+        2.4379450323898197,
+        -0.23203179651427774
+      ]
+    },
+    {
+      "date": "2017-03-09",
+      "fit_last_date": "2017-03-08",
+      "fit_n": 1785,
+      "warnings": [],
+      "iterations": 80,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.209708072594651,
+        2.450534275056313,
+        -0.2304307780662569
+      ]
+    },
+    {
+      "date": "2017-04-07",
+      "fit_last_date": "2017-04-06",
+      "fit_n": 1806,
+      "warnings": [],
+      "iterations": 68,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.209707616872549,
+        2.4505340873409835,
+        -0.2304307026239556
+      ]
+    },
+    {
+      "date": "2017-05-09",
+      "fit_last_date": "2017-05-08",
+      "fit_n": 1827,
+      "warnings": [],
+      "iterations": 78,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.241588698853548,
+        2.4588122819274787,
+        -0.22937794157908797
+      ]
+    },
+    {
+      "date": "2017-06-08",
+      "fit_last_date": "2017-06-07",
+      "fit_n": 1848,
+      "warnings": [],
+      "iterations": 88,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.241589368000746,
+        2.4588125447694154,
+        -0.2293780500683411
+      ]
+    },
+    {
+      "date": "2017-07-10",
+      "fit_last_date": "2017-07-07",
+      "fit_n": 1869,
+      "warnings": [],
+      "iterations": 55,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.556221393583627,
+        2.1928612028386425,
+        -0.15301522977352278
+      ]
+    },
+    {
+      "date": "2017-08-08",
+      "fit_last_date": "2017-08-07",
+      "fit_n": 1890,
+      "warnings": [],
+      "iterations": 145,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.16122261453981,
+        2.4379443322458627,
+        -0.23203149296578118
+      ]
+    },
+    {
+      "date": "2017-09-07",
+      "fit_last_date": "2017-09-06",
+      "fit_n": 1911,
+      "warnings": [],
+      "iterations": 51,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5528732207497455,
+        2.191678159828797,
+        -0.15277294142770614
+      ]
+    },
+    {
+      "date": "2017-10-06",
+      "fit_last_date": "2017-10-05",
+      "fit_n": 1932,
+      "warnings": [],
+      "iterations": 200,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.918991922514806,
+        2.3525091538606375,
+        -0.2146736513416556
+      ]
+    },
+    {
+      "date": "2017-11-06",
+      "fit_last_date": "2017-11-03",
+      "fit_n": 1953,
+      "warnings": [],
+      "iterations": 181,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.1516960564659655,
+        2.4354706836270594,
+        -0.23234608049889616
+      ]
+    },
+    {
+      "date": "2017-12-06",
+      "fit_last_date": "2017-12-05",
+      "fit_n": 1974,
+      "warnings": [],
+      "iterations": 698,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.151694753022383,
+        2.435470099646352,
+        -0.23234583813248477
+      ]
+    },
+    {
+      "date": "2018-01-08",
+      "fit_last_date": "2018-01-05",
+      "fit_n": 1995,
+      "warnings": [],
+      "iterations": 47,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.684105700842679,
+        2.2395481109791717,
+        -0.1639591619472469
+      ]
+    },
+    {
+      "date": "2018-02-07",
+      "fit_last_date": "2018-02-06",
+      "fit_n": 2016,
+      "warnings": [],
+      "iterations": 153,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.044463756108058,
+        2.407627207405369,
+        -0.23588742188213985
+      ]
+    },
+    {
+      "date": "2018-03-09",
+      "fit_last_date": "2018-03-08",
+      "fit_n": 2037,
+      "warnings": [],
+      "iterations": 156,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.887177572342807,
+        2.3327363522396354,
+        -0.17343421266696168
+      ]
+    },
+    {
+      "date": "2018-04-10",
+      "fit_last_date": "2018-04-09",
+      "fit_n": 2058,
+      "warnings": [],
+      "iterations": 94,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.868012373502722,
+        2.324285146072185,
+        -0.16209548475316637
+      ]
+    },
+    {
+      "date": "2018-05-09",
+      "fit_last_date": "2018-05-08",
+      "fit_n": 2079,
+      "warnings": [],
+      "iterations": 250,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.004298420786199,
+        2.388113598832888,
+        -0.21069343635190307
+      ]
+    },
+    {
+      "date": "2018-06-08",
+      "fit_last_date": "2018-06-07",
+      "fit_n": 2100,
+      "warnings": [],
+      "iterations": 108,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.004310834829994,
+        2.388119672835728,
+        -0.21069860352929481
+      ]
+    },
+    {
+      "date": "2018-07-10",
+      "fit_last_date": "2018-07-09",
+      "fit_n": 2121,
+      "warnings": [],
+      "iterations": 127,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.004308069143917,
+        2.388118314310077,
+        -0.21069745861564115
+      ]
+    },
+    {
+      "date": "2018-08-08",
+      "fit_last_date": "2018-08-07",
+      "fit_n": 2142,
+      "warnings": [],
+      "iterations": 200,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.1008624050733715,
+        2.4324026443631794,
+        -0.24542290782727605
+      ]
+    },
+    {
+      "date": "2018-09-07",
+      "fit_last_date": "2018-09-06",
+      "fit_n": 2163,
+      "warnings": [],
+      "iterations": 85,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.887172684271718,
+        2.332733900981566,
+        -0.173431791840585
+      ]
+    },
+    {
+      "date": "2018-10-08",
+      "fit_last_date": "2018-10-05",
+      "fit_n": 2184,
+      "warnings": [],
+      "iterations": 602,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.887162242098384,
+        2.3327287804895604,
+        -0.17342746142981014
+      ]
+    },
+    {
+      "date": "2018-11-06",
+      "fit_last_date": "2018-11-05",
+      "fit_n": 2205,
+      "warnings": [],
+      "iterations": 72,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.093519399035216,
+        2.430323306766212,
+        -0.2454714093759378
+      ]
+    },
+    {
+      "date": "2018-12-07",
+      "fit_last_date": "2018-12-06",
+      "fit_n": 2226,
+      "warnings": [],
+      "iterations": 1522,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.884804617917752,
+        2.3315829202117584,
+        -0.16411988152930235
+      ]
+    },
+    {
+      "date": "2019-01-09",
+      "fit_last_date": "2019-01-08",
+      "fit_n": 2247,
+      "warnings": [],
+      "iterations": 72,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.7401207028035515,
+        2.263133711521448,
+        -0.10771792046639916
+      ]
+    },
+    {
+      "date": "2019-02-08",
+      "fit_last_date": "2019-02-07",
+      "fit_n": 2268,
+      "warnings": [],
+      "iterations": 65,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.884822165092501,
+        2.331590599664409,
+        -0.16412196305714133
+      ]
+    },
+    {
+      "date": "2019-03-12",
+      "fit_last_date": "2019-03-11",
+      "fit_n": 2289,
+      "warnings": [],
+      "iterations": 72,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.888902410189459,
+        2.3315251935466605,
+        -0.16154685826724346
+      ]
+    },
+    {
+      "date": "2019-04-10",
+      "fit_last_date": "2019-04-09",
+      "fit_n": 2310,
+      "warnings": [],
+      "iterations": 72,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.888902589129728,
+        2.3315253008797825,
+        -0.1615469785405068
+      ]
+    },
+    {
+      "date": "2019-05-10",
+      "fit_last_date": "2019-05-09",
+      "fit_n": 2331,
+      "warnings": [],
+      "iterations": 60,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.888904063346402,
+        2.331525990329027,
+        -0.16154741246138116
+      ]
+    },
+    {
+      "date": "2019-06-11",
+      "fit_last_date": "2019-06-10",
+      "fit_n": 2352,
+      "warnings": [],
+      "iterations": 80,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.88890466046071,
+        2.3315264011182535,
+        -0.16154790351703952
+      ]
+    },
+    {
+      "date": "2019-07-11",
+      "fit_last_date": "2019-07-10",
+      "fit_n": 2373,
+      "warnings": [],
+      "iterations": 157,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.888904900133724,
+        2.331526058741261,
+        -0.1615472085278924
+      ]
+    },
+    {
+      "date": "2019-08-09",
+      "fit_last_date": "2019-08-08",
+      "fit_n": 2394,
+      "warnings": [],
+      "iterations": 121,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.002385972841239,
+        2.3851363878065968,
+        -0.20398743088276206
+      ]
+    },
+    {
+      "date": "2019-09-10",
+      "fit_last_date": "2019-09-09",
+      "fit_n": 2415,
+      "warnings": [],
+      "iterations": 76,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.888905721917723,
+        2.331526638240703,
+        -0.1615476432254752
+      ]
+    },
+    {
+      "date": "2019-10-09",
+      "fit_last_date": "2019-10-08",
+      "fit_n": 2436,
+      "warnings": [],
+      "iterations": 114,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.891543371900184,
+        2.3314846021408755,
+        -0.15988343806272098
+      ]
+    },
+    {
+      "date": "2019-11-07",
+      "fit_last_date": "2019-11-06",
+      "fit_n": 2457,
+      "warnings": [],
+      "iterations": 143,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.954445294315974,
+        2.360393457267719,
+        -0.18262920711413244
+      ]
+    },
+    {
+      "date": "2019-12-09",
+      "fit_last_date": "2019-12-06",
+      "fit_n": 2478,
+      "warnings": [],
+      "iterations": 125,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.902151381638674,
+        2.331315685437275,
+        -0.1531904402247477
+      ]
+    },
+    {
+      "date": "2020-01-09",
+      "fit_last_date": "2020-01-08",
+      "fit_n": 2499,
+      "warnings": [],
+      "iterations": 826,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.912880787035505,
+        2.331146376738481,
+        -0.14642373012703302
+      ]
+    },
+    {
+      "date": "2020-02-10",
+      "fit_last_date": "2020-02-07",
+      "fit_n": 2520,
+      "warnings": [],
+      "iterations": 1346,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.902157200316836,
+        2.3313160302076525,
+        -0.15318753450859646
+      ]
+    },
+    {
+      "date": "2020-03-11",
+      "fit_last_date": "2020-03-10",
+      "fit_n": 2541,
+      "warnings": [],
+      "iterations": 198,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.354586313558414,
+        2.518050010813276,
+        -0.2022799465299805
+      ]
+    },
+    {
+      "date": "2020-04-09",
+      "fit_last_date": "2020-04-08",
+      "fit_n": 2562,
+      "warnings": [],
+      "iterations": 573,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.200500347774323,
+        2.404282685763974,
+        0.02431279281472598
+      ]
+    },
+    {
+      "date": "2020-05-11",
+      "fit_last_date": "2020-05-08",
+      "fit_n": 2583,
+      "warnings": [],
+      "iterations": 206,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.20048631364773,
+        2.4042770164224407,
+        0.024314137760057974
+      ]
+    },
+    {
+      "date": "2020-06-10",
+      "fit_last_date": "2020-06-09",
+      "fit_n": 2604,
+      "warnings": [],
+      "iterations": 107,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.137006537430921,
+        2.3778178944157276,
+        0.03132681048663244
+      ]
+    },
+    {
+      "date": "2020-07-10",
+      "fit_last_date": "2020-07-09",
+      "fit_n": 2625,
+      "warnings": [],
+      "iterations": 153,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.137006063262447,
+        2.3778177227391097,
+        0.03132684329783331
+      ]
+    },
+    {
+      "date": "2020-08-10",
+      "fit_last_date": "2020-08-07",
+      "fit_n": 2646,
+      "warnings": [],
+      "iterations": 149,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.02442068145217,
+        2.3291183883648046,
+        0.04494658284856001
+      ]
+    },
+    {
+      "date": "2020-09-09",
+      "fit_last_date": "2020-09-08",
+      "fit_n": 2667,
+      "warnings": [],
+      "iterations": 88,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -5.024422274665426,
+        2.329119028066458,
+        0.04494641875084682
+      ]
+    },
+    {
+      "date": "2020-10-08",
+      "fit_last_date": "2020-10-07",
+      "fit_n": 2688,
+      "warnings": [],
+      "iterations": 75,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.91376660903336,
+        2.2831125845791007,
+        0.05709303545162925
+      ]
+    },
+    {
+      "date": "2020-11-06",
+      "fit_last_date": "2020-11-05",
+      "fit_n": 2709,
+      "warnings": [],
+      "iterations": 1253,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.993615926582493,
+        2.314829236190178,
+        0.04931652863130864
+      ]
+    },
+    {
+      "date": "2020-12-08",
+      "fit_last_date": "2020-12-07",
+      "fit_n": 2730,
+      "warnings": [],
+      "iterations": 74,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.863006445590145,
+        2.259989800340861,
+        0.06401166541028402
+      ]
+    },
+    {
+      "date": "2021-01-08",
+      "fit_last_date": "2021-01-07",
+      "fit_n": 2751,
+      "warnings": [],
+      "iterations": 417,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.731479310368741,
+        2.202499257917168,
+        0.08032172741604882
+      ]
+    },
+    {
+      "date": "2021-02-09",
+      "fit_last_date": "2021-02-08",
+      "fit_n": 2772,
+      "warnings": [],
+      "iterations": 121,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.680576919260147,
+        2.1792744475271775,
+        0.08728460245225733
+      ]
+    },
+    {
+      "date": "2021-03-11",
+      "fit_last_date": "2021-03-10",
+      "fit_n": 2793,
+      "warnings": [],
+      "iterations": 88,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.639285772188941,
+        2.162013351262658,
+        0.09187967870423108
+      ]
+    },
+    {
+      "date": "2021-04-12",
+      "fit_last_date": "2021-04-09",
+      "fit_n": 2814,
+      "warnings": [],
+      "iterations": 62,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.521011719283706,
+        2.112475457277469,
+        0.10510538277139858
+      ]
+    },
+    {
+      "date": "2021-05-11",
+      "fit_last_date": "2021-05-10",
+      "fit_n": 2835,
+      "warnings": [],
+      "iterations": 51,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.484876265231378,
+        2.097348111085836,
+        0.10914105704806332
+      ]
+    },
+    {
+      "date": "2021-06-10",
+      "fit_last_date": "2021-06-09",
+      "fit_n": 2856,
+      "warnings": [],
+      "iterations": 57,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.484877756702247,
+        2.097348646087326,
+        0.10914093927845059
+      ]
+    },
+    {
+      "date": "2021-07-12",
+      "fit_last_date": "2021-07-09",
+      "fit_n": 2877,
+      "warnings": [],
+      "iterations": 449,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.48487931923728,
+        2.0973489691369878,
+        0.10914098632525082
+      ]
+    },
+    {
+      "date": "2021-08-10",
+      "fit_last_date": "2021-08-09",
+      "fit_n": 2898,
+      "warnings": [],
+      "iterations": 102,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.490755928144949,
+        2.0991255534670756,
+        0.10894069938956719
+      ]
+    },
+    {
+      "date": "2021-09-09",
+      "fit_last_date": "2021-09-08",
+      "fit_n": 2919,
+      "warnings": [],
+      "iterations": 62,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.496691558492785,
+        2.099696678236228,
+        0.10955454274170506
+      ]
+    },
+    {
+      "date": "2021-10-08",
+      "fit_last_date": "2021-10-07",
+      "fit_n": 2940,
+      "warnings": [],
+      "iterations": 200,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.445130682846866,
+        2.0807090005185955,
+        0.11358023217530899
+      ]
+    },
+    {
+      "date": "2021-11-08",
+      "fit_last_date": "2021-11-05",
+      "fit_n": 2961,
+      "warnings": [],
+      "iterations": 65,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.456241986965551,
+        2.083122560243737,
+        0.11383236176023104
+      ]
+    },
+    {
+      "date": "2021-12-08",
+      "fit_last_date": "2021-12-07",
+      "fit_n": 2982,
+      "warnings": [],
+      "iterations": 60,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.4562387165915425,
+        2.083121308952002,
+        0.11383264688586792
+      ]
+    },
+    {
+      "date": "2022-01-07",
+      "fit_last_date": "2022-01-06",
+      "fit_n": 3003,
+      "warnings": [],
+      "iterations": 215,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.4227358614257355,
+        2.0713338289991157,
+        0.11608135463042402
+      ]
+    },
+    {
+      "date": "2022-02-08",
+      "fit_last_date": "2022-02-07",
+      "fit_n": 3024,
+      "warnings": [],
+      "iterations": 77,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.422736307540504,
+        2.071334190418497,
+        0.11608120325909965
+      ]
+    },
+    {
+      "date": "2022-03-10",
+      "fit_last_date": "2022-03-09",
+      "fit_n": 3045,
+      "warnings": [],
+      "iterations": 122,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.422739785718136,
+        2.071335522961135,
+        0.11608089200684901
+      ]
+    },
+    {
+      "date": "2022-04-08",
+      "fit_last_date": "2022-04-07",
+      "fit_n": 3066,
+      "warnings": [],
+      "iterations": 115,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.422249092246943,
+        2.071130121829242,
+        0.11613566245144824
+      ]
+    },
+    {
+      "date": "2022-05-10",
+      "fit_last_date": "2022-05-09",
+      "fit_n": 3087,
+      "warnings": [],
+      "iterations": 97,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.62229619506661,
+        2.152682802123479,
+        0.09525704194071238
+      ]
+    },
+    {
+      "date": "2022-06-09",
+      "fit_last_date": "2022-06-08",
+      "fit_n": 3108,
+      "warnings": [],
+      "iterations": 54,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.595640827198054,
+        2.1405210660633998,
+        0.09890314216033858
+      ]
+    },
+    {
+      "date": "2022-07-12",
+      "fit_last_date": "2022-07-11",
+      "fit_n": 3129,
+      "warnings": [],
+      "iterations": 76,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.69803076073174,
+        2.18051524649303,
+        0.11047322146507099
+      ]
+    },
+    {
+      "date": "2022-08-10",
+      "fit_last_date": "2022-08-09",
+      "fit_n": 3150,
+      "warnings": [],
+      "iterations": 73,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.626237483789396,
+        2.1492820846513325,
+        0.1225631957881177
+      ]
+    },
+    {
+      "date": "2022-09-09",
+      "fit_last_date": "2022-09-08",
+      "fit_n": 3171,
+      "warnings": [],
+      "iterations": 97,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.6980287301133785,
+        2.1805143780949834,
+        0.11047354151295963
+      ]
+    },
+    {
+      "date": "2022-10-10",
+      "fit_last_date": "2022-10-07",
+      "fit_n": 3192,
+      "warnings": [],
+      "iterations": 272,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.629118619384826,
+        2.1523121480852296,
+        0.12061192834516987
+      ]
+    },
+    {
+      "date": "2022-11-08",
+      "fit_last_date": "2022-11-07",
+      "fit_n": 3213,
+      "warnings": [],
+      "iterations": 183,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.626232612872627,
+        2.1492803589537743,
+        0.12256362020849565
+      ]
+    },
+    {
+      "date": "2022-12-08",
+      "fit_last_date": "2022-12-07",
+      "fit_n": 3234,
+      "warnings": [],
+      "iterations": 61,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.622299122277013,
+        2.152684172108934,
+        0.09525669500391132
+      ]
+    },
+    {
+      "date": "2023-01-10",
+      "fit_last_date": "2023-01-09",
+      "fit_n": 3255,
+      "warnings": [],
+      "iterations": 63,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.622298114504474,
+        2.15268375239026,
+        0.09525673558768233
+      ]
+    },
+    {
+      "date": "2023-02-09",
+      "fit_last_date": "2023-02-08",
+      "fit_n": 3276,
+      "warnings": [],
+      "iterations": 60,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.605639474038412,
+        2.1450830833324233,
+        0.09753542876698873
+      ]
+    },
+    {
+      "date": "2023-03-13",
+      "fit_last_date": "2023-03-10",
+      "fit_n": 3297,
+      "warnings": [],
+      "iterations": 67,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.622296780783017,
+        2.152683170996056,
+        0.09525689380498648
+      ]
+    },
+    {
+      "date": "2023-04-12",
+      "fit_last_date": "2023-04-11",
+      "fit_n": 3318,
+      "warnings": [],
+      "iterations": 79,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.6056378645709515,
+        2.145082412686776,
+        0.09753561061290128
+      ]
+    },
+    {
+      "date": "2023-05-11",
+      "fit_last_date": "2023-05-10",
+      "fit_n": 3339,
+      "warnings": [],
+      "iterations": 81,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.605637960795434,
+        2.1450824515940212,
+        0.09753559375549514
+      ]
+    },
+    {
+      "date": "2023-06-12",
+      "fit_last_date": "2023-06-09",
+      "fit_n": 3360,
+      "warnings": [],
+      "iterations": 70,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.595638877368401,
+        2.140520105786436,
+        0.09890346060387856
+      ]
+    },
+    {
+      "date": "2023-07-13",
+      "fit_last_date": "2023-07-12",
+      "fit_n": 3381,
+      "warnings": [],
+      "iterations": 71,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.593481998869606,
+        2.1395358193487937,
+        0.09919861870119462
+      ]
+    },
+    {
+      "date": "2023-08-11",
+      "fit_last_date": "2023-08-10",
+      "fit_n": 3402,
+      "warnings": [],
+      "iterations": 72,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.593481512060748,
+        2.139535605746403,
+        0.09919867678900118
+      ]
+    },
+    {
+      "date": "2023-09-12",
+      "fit_last_date": "2023-09-11",
+      "fit_n": 3423,
+      "warnings": [],
+      "iterations": 117,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.589617631491365,
+        2.1377727635907604,
+        0.09972714047859199
+      ]
+    },
+    {
+      "date": "2023-10-11",
+      "fit_last_date": "2023-10-10",
+      "fit_n": 3444,
+      "warnings": [],
+      "iterations": 76,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.516387592879255,
+        2.107767057483443,
+        0.10747162816005584
+      ]
+    },
+    {
+      "date": "2023-11-09",
+      "fit_last_date": "2023-11-08",
+      "fit_n": 3465,
+      "warnings": [],
+      "iterations": 105,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.509972428133722,
+        2.104935483143535,
+        0.1082854816758001
+      ]
+    },
+    {
+      "date": "2023-12-11",
+      "fit_last_date": "2023-12-08",
+      "fit_n": 3486,
+      "warnings": [],
+      "iterations": 57,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.532723103792591,
+        2.1118140169414232,
+        0.10750964815940733
+      ]
+    },
+    {
+      "date": "2024-01-11",
+      "fit_last_date": "2024-01-10",
+      "fit_n": 3507,
+      "warnings": [],
+      "iterations": 59,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.532723393205629,
+        2.111814135497127,
+        0.10750961298472816
+      ]
+    },
+    {
+      "date": "2024-02-12",
+      "fit_last_date": "2024-02-09",
+      "fit_n": 3528,
+      "warnings": [],
+      "iterations": 56,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.532723860014812,
+        2.111814328167384,
+        0.10750955987765565
+      ]
+    },
+    {
+      "date": "2024-03-13",
+      "fit_last_date": "2024-03-12",
+      "fit_n": 3549,
+      "warnings": [],
+      "iterations": 56,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5327239324359425,
+        2.111814347943664,
+        0.10750955491243985
+      ]
+    },
+    {
+      "date": "2024-04-12",
+      "fit_last_date": "2024-04-11",
+      "fit_n": 3570,
+      "warnings": [],
+      "iterations": 64,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5327251460838625,
+        2.1118148736679245,
+        0.10750940488372862
+      ]
+    },
+    {
+      "date": "2024-05-13",
+      "fit_last_date": "2024-05-10",
+      "fit_n": 3591,
+      "warnings": [],
+      "iterations": 92,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.51525424549618,
+        2.1065324484364965,
+        0.10810531923048927
+      ]
+    },
+    {
+      "date": "2024-06-12",
+      "fit_last_date": "2024-06-11",
+      "fit_n": 3612,
+      "warnings": [],
+      "iterations": 118,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5458042148435425,
+        2.1177822640123622,
+        0.10572038661945982
+      ]
+    },
+    {
+      "date": "2024-07-15",
+      "fit_last_date": "2024-07-12",
+      "fit_n": 3633,
+      "warnings": [],
+      "iterations": 81,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.562890778433825,
+        2.123277669150184,
+        0.10491796015321597
+      ]
+    },
+    {
+      "date": "2024-08-13",
+      "fit_last_date": "2024-08-12",
+      "fit_n": 3654,
+      "warnings": [],
+      "iterations": 171,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.619315455741798,
+        2.1496979941001655,
+        0.09674874438229608
+      ]
+    },
+    {
+      "date": "2024-09-12",
+      "fit_last_date": "2024-09-11",
+      "fit_n": 3675,
+      "warnings": [],
+      "iterations": 88,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.603721223785669,
+        2.1435518318569393,
+        0.09823547001332145
+      ]
+    },
+    {
+      "date": "2024-10-11",
+      "fit_last_date": "2024-10-10",
+      "fit_n": 3696,
+      "warnings": [],
+      "iterations": 64,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.545813435565833,
+        2.117786470415467,
+        0.10571912160412467
+      ]
+    },
+    {
+      "date": "2024-11-11",
+      "fit_last_date": "2024-11-08",
+      "fit_n": 3717,
+      "warnings": [],
+      "iterations": 66,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.532723023148378,
+        2.111813808902184,
+        0.1075097665548217
+      ]
+    },
+    {
+      "date": "2024-12-11",
+      "fit_last_date": "2024-12-10",
+      "fit_n": 3738,
+      "warnings": [],
+      "iterations": 63,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.532722957646428,
+        2.111813772137481,
+        0.10750978118593402
+      ]
+    },
+    {
+      "date": "2025-01-14",
+      "fit_last_date": "2025-01-13",
+      "fit_n": 3759,
+      "warnings": [],
+      "iterations": 67,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.532723129303463,
+        2.1118138446676085,
+        0.10750974833581672
+      ]
+    },
+    {
+      "date": "2025-02-13",
+      "fit_last_date": "2025-02-12",
+      "fit_n": 3780,
+      "warnings": [],
+      "iterations": 64,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.532722666996364,
+        2.111813663419383,
+        0.10750979158883034
+      ]
+    },
+    {
+      "date": "2025-03-17",
+      "fit_last_date": "2025-03-14",
+      "fit_n": 3801,
+      "warnings": [],
+      "iterations": 81,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5458032406561415,
+        2.1177819995733955,
+        0.10572039893346385
+      ]
+    },
+    {
+      "date": "2025-04-15",
+      "fit_last_date": "2025-04-14",
+      "fit_n": 3822,
+      "warnings": [],
+      "iterations": 766,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.619483170555753,
+        2.1439201408578157,
+        0.1256935991867607
+      ]
+    },
+    {
+      "date": "2025-05-15",
+      "fit_last_date": "2025-05-14",
+      "fit_n": 3843,
+      "warnings": [],
+      "iterations": 85,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.619322600898613,
+        2.14970074496955,
+        0.09674810614733076
+      ]
+    },
+    {
+      "date": "2025-06-16",
+      "fit_last_date": "2025-06-13",
+      "fit_n": 3864,
+      "warnings": [],
+      "iterations": 94,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.625389304841292,
+        2.1517477491575505,
+        0.09639927268118953
+      ]
+    },
+    {
+      "date": "2025-07-17",
+      "fit_last_date": "2025-07-16",
+      "fit_n": 3885,
+      "warnings": [],
+      "iterations": 1697,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.624535458917421,
+        2.1513588138233786,
+        0.09651565505821225
+      ]
+    },
+    {
+      "date": "2025-08-15",
+      "fit_last_date": "2025-08-14",
+      "fit_n": 3906,
+      "warnings": [],
+      "iterations": 290,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.62453693806026,
+        2.151359425725161,
+        0.09651548954060729
+      ]
+    },
+    {
+      "date": "2025-09-16",
+      "fit_last_date": "2025-09-15",
+      "fit_n": 3927,
+      "warnings": [],
+      "iterations": 85,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.572022724105409,
+        2.1274373553980013,
+        0.10367340252056323
+      ]
+    },
+    {
+      "date": "2025-10-15",
+      "fit_last_date": "2025-10-14",
+      "fit_n": 3948,
+      "warnings": [],
+      "iterations": 86,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.572022806597488,
+        2.1274373815788294,
+        0.10367339619504179
+      ]
+    },
+    {
+      "date": "2025-11-13",
+      "fit_last_date": "2025-11-12",
+      "fit_n": 3969,
+      "warnings": [],
+      "iterations": 1118,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.562887113191437,
+        2.1232758877411584,
+        0.10491853941861962
+      ]
+    },
+    {
+      "date": "2025-12-15",
+      "fit_last_date": "2025-12-12",
+      "fit_n": 3990,
+      "warnings": [],
+      "iterations": 67,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5475976780445535,
+        2.116311068509731,
+        0.10700251098316471
+      ]
+    },
+    {
+      "date": "2026-01-15",
+      "fit_last_date": "2026-01-14",
+      "fit_n": 4011,
+      "warnings": [],
+      "iterations": 281,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5475984769095135,
+        2.1163110833802534,
+        0.10700263508796048
+      ]
+    },
+    {
+      "date": "2026-02-17",
+      "fit_last_date": "2026-02-13",
+      "fit_n": 4032,
+      "warnings": [],
+      "iterations": 193,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.54759814565287,
+        2.1163109567708815,
+        0.10700265998960212
+      ]
+    },
+    {
+      "date": "2026-03-18",
+      "fit_last_date": "2026-03-17",
+      "fit_n": 4053,
+      "warnings": [],
+      "iterations": 92,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.5687374735257436,
+        2.1227019148525414,
+        0.10628203902263067
+      ]
+    },
+    {
+      "date": "2026-04-17",
+      "fit_last_date": "2026-04-16",
+      "fit_n": 4074,
+      "warnings": [],
+      "iterations": 111,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.523048292307976,
+        2.105127754745496,
+        0.11034884112045518
+      ]
+    },
+    {
+      "date": "2026-05-18",
+      "fit_last_date": "2026-05-15",
+      "fit_n": 4095,
+      "warnings": [],
+      "iterations": 66,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.548694677564072,
+        2.113203854550761,
+        0.10925938263447676
+      ]
+    },
+    {
+      "date": "2026-06-17",
+      "fit_last_date": "2026-06-16",
+      "fit_n": 4116,
+      "warnings": [],
+      "iterations": 179,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.516602199508384,
+        2.1021912938605283,
+        0.11122748656265102
+      ]
+    },
+    {
+      "date": "2026-07-20",
+      "fit_last_date": "2026-07-17",
+      "fit_n": 4137,
+      "warnings": [],
+      "iterations": 4708,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.54864772988185,
+        2.1131849141904695,
+        0.10926413755623798
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "fit_last_date": "2026-08-17",
+      "fit_n": 4158,
+      "warnings": [],
+      "iterations": 64,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.553210305630955,
+        2.112847841295718,
+        0.11025376233963158
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "fit_last_date": "2026-09-16",
+      "fit_n": 4179,
+      "warnings": [],
+      "iterations": 74,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.567302722830618,
+        2.1173368357699474,
+        0.10962093095527337
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "fit_last_date": "2026-10-15",
+      "fit_n": 4200,
+      "warnings": [],
+      "iterations": 207,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.567313868820406,
+        2.1173402477446643,
+        0.10962052823627744
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "fit_last_date": "2026-11-13",
+      "fit_n": 4221,
+      "warnings": [],
+      "iterations": 88,
+      "solver": "statsmodels_IRLS",
+      "params": [
+        -4.567302411291735,
+        2.1173366981674633,
+        0.10962097074651922
+      ]
+    }
+  ],
+  "features": [
+    "intercept",
+    "log_VIX_Lag1",
+    "RV_21"
+  ]
+}

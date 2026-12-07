@@ -1,0 +1,311 @@
+{
+  "entries": [
+    {
+      "model_id": "main/B1",
+      "method": "SPCI",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/B2",
+      "method": "SAOCP",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/B3",
+      "method": "Conformal PID",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/B4",
+      "method": "DtACI",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/B5",
+      "method": "ECI",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/B6",
+      "method": "CPTC",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/B7",
+      "method": "Online conformal quantile tracking",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/B8",
+      "method": "COP",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/R1",
+      "method": "Symmetric Student-t GARCH",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/R2",
+      "method": "Scalar calibration on symmetric Student-t GARCH",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/R3",
+      "method": "Realized-volatility pulse calibration",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/R4",
+      "method": "Direct lagged-VIX and realized-volatility quantile regression",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/RWC",
+      "method": "Recency-weighted empirical score quantile",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "main/TWC",
+      "method": "Trailing empirical score quantile",
+      "forecast_path": "results/vtag_e_20261201/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B1",
+      "method": "SPCI",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B2",
+      "method": "SAOCP",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B3",
+      "method": "Conformal PID",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B4",
+      "method": "DtACI",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B5",
+      "method": "ECI",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B6",
+      "method": "CPTC",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B7",
+      "method": "Online conformal quantile tracking",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/B8",
+      "method": "COP",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/R1",
+      "method": "Symmetric Student-t GARCH",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/R2",
+      "method": "Scalar calibration on symmetric Student-t GARCH",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/R3",
+      "method": "Realized-volatility pulse calibration",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/R4",
+      "method": "Direct lagged-VIX and realized-volatility quantile regression",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/RWC",
+      "method": "Recency-weighted empirical score quantile",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "original/TWC",
+      "method": "Trailing empirical score quantile",
+      "forecast_path": "results/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B1",
+      "method": "SPCI",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B2",
+      "method": "SAOCP",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B3",
+      "method": "Conformal PID",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B4",
+      "method": "DtACI",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B5",
+      "method": "ECI",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B6",
+      "method": "CPTC",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B7",
+      "method": "Online conformal quantile tracking",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/B8",
+      "method": "COP",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/R1",
+      "method": "Symmetric Student-t GARCH",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/R2",
+      "method": "Scalar calibration on symmetric Student-t GARCH",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/R3",
+      "method": "Realized-volatility pulse calibration",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/R4",
+      "method": "Direct lagged-VIX and realized-volatility quantile regression",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/RWC",
+      "method": "Recency-weighted empirical score quantile",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "retuned/TWC",
+      "method": "Trailing empirical score quantile",
+      "forecast_path": "results/retuned_20261201_final/daily_forecasts.csv"
+    },
+    {
+      "model_id": "robustness/GJR_base/GJR_GARCH_t_base",
+      "method": "Asymmetric Student-t GJR-GARCH",
+      "forecast_path": "results/robustness_forecasts.csv"
+    },
+    {
+      "model_id": "robustness/R2/GJR_GARCH_t",
+      "method": "Scalar calibration on asymmetric Student-t GJR-GARCH",
+      "forecast_path": "results/robustness_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B1",
+      "method": "SPCI",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B2",
+      "method": "SAOCP",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B3",
+      "method": "Conformal PID",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B4",
+      "method": "DtACI",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B5",
+      "method": "ECI",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B6",
+      "method": "CPTC",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B7",
+      "method": "Online conformal quantile tracking",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/B8",
+      "method": "COP",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/R1",
+      "method": "Symmetric Student-t GARCH",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/R2",
+      "method": "Scalar calibration on symmetric Student-t GARCH",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/R3",
+      "method": "Realized-volatility pulse calibration",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/R4",
+      "method": "Direct lagged-VIX and realized-volatility quantile regression",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/RWC",
+      "method": "Recency-weighted empirical score quantile",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    },
+    {
+      "model_id": "safety_rerun/TWC",
+      "method": "Trailing empirical score quantile",
+      "forecast_path": "results/audit_round2/safety_rerun/daily_forecasts.csv"
+    }
+  ],
+  "input_sha256": {
+    "results/vtag_e_20261201/daily_forecasts.csv": "d66e30143829e9d00a794c766460b2bd6193127fe08aaf63ddcafd65356ff6fb",
+    "results/daily_forecasts.csv": "8ab723713f264e21315e0e18fd2a115401cf323a5aaa9a0f0cc16a413be1cb39",
+    "results/robustness_forecasts.csv": "244d620291138f0becdfdfa9c0b89900e1ca182395fa86e3262d551d6030f6fd",
+    "results/retuned_20261201_final/daily_forecasts.csv": "c8172f6aa6a31939b740175833d4fa4037d65c9e96aadda739496f70b36245e5",
+    "results/audit_round2/safety_rerun/daily_forecasts.csv": "c8172f6aa6a31939b740175833d4fa4037d65c9e96aadda739496f70b36245e5",
+    "results/vtag_e_final_20261202/daily_forecasts.csv": "2c3975a797a5fd61e57256d6325befa1946148623abefb90639b45eb8731de9a",
+    "results/India_settings.json": "db0a0f4fd73685ff6944bbd8a6b52946646d94c9dec9817b055defd72b8dfafa",
+    "results/US_settings.json": "4278a7ceb8c1ebfcc0c7744f0f5400d464663bd69fb54d462d4021a2152df782",
+    "results/audit_round2/safety_rerun/India_settings.json": "02d21c349401f4db25ae891f00baf2798b887ddd110c20ced7b3f2f957a5e556",
+    "results/audit_round2/safety_rerun/US_settings.json": "24cc40e3bad1a3a672469fbbc3ec53cc0dfba7b3c1412ff55669e8c279e8cdea",
+    "results/retuned_20261201_final/India_settings.json": "0b1ff4d50df5996ec0f19a628ff00432ed99c9f7163708da5e2e6ad498d26079",
+    "results/retuned_20261201_final/US_settings.json": "1e6c936f8b29c507c85d07c604838a5827b0ebe039645acb3327b271764ad1da",
+    "results/robustness_settings.json": "27accee8e5605970c1669c93398f59bf72fa00747a1aee9307c39e7649fd61e8",
+    "results/vtag_c_20261201/inputs/16_India_settings.json": "02d21c349401f4db25ae891f00baf2798b887ddd110c20ced7b3f2f957a5e556",
+    "results/vtag_c_20261201/inputs/19_US_settings.json": "24cc40e3bad1a3a672469fbbc3ec53cc0dfba7b3c1412ff55669e8c279e8cdea"
+  }
+}

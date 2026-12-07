@@ -1,0 +1,16 @@
+[
+  {
+    "file": "nasdaq100.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100&cosd=2010-01-01&coed=2025-12-31",
+    "retrieved_at_utc": "2026-12-03T17:03:53.501187+00:00",
+    "bytes": 83694,
+    "sha256": "d0415507b4e3863fb1465a4510b08539e0a013a19b8613138d3cd2c89ae2c382"
+  },
+  {
+    "file": "vxn.csv",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv",
+    "retrieved_at_utc": "2026-12-03T17:03:53.831073+00:00",
+    "bytes": 221052,
+    "sha256": "c1ab90b8beec17275ec4663ce20b9b352b40d0128c8ea7b41dda3f1b8be05d75"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "first_test_session": "2020-01-02",
+  "last_test_session": "2025-12-31",
+  "test_sessions_per_alpha": 1508,
+  "initialization_sessions": 2013,
+  "validation_sessions": 503,
+  "eligibility_and_alignment": "All table models have one finite forecast per common test date and alpha.",
+  "vxn_source_cutoff": "Prior Nasdaq trading session close on all test dates.",
+  "validation_policy": "Fixed blend weights from pooled India and S&P 500 validation. ECI/LQT settings from aligned S&P 500 validation. IV-CAViaR specification fixed. Historical retrospective comparator extension.",
+  "checked_against_archives": {
+    "table8_daily_max_abs_difference": 0.0,
+    "extension_daily_max_abs_difference": 0.0,
+    "extended_table_numeric_max_abs_difference": 0.0
+  },
+  "archive_parity_absolute_tolerance": 1e-11,
+  "input_sha256": {
+    "data/review_sources/nasdaq100.csv": "d0415507b4e3863fb1465a4510b08539e0a013a19b8613138d3cd2c89ae2c382",
+    "data/review_sources/vxn.csv": "c1ab90b8beec17275ec4663ce20b9b352b40d0128c8ea7b41dda3f1b8be05d75",
+    "results/review/aligned/weights.json": "01ba0c51d5b171d5c742deb313432ed66ca820af321820411dc73c7958193b3c",
+    "results/review/aligned/benchmark_validation_grid.csv": "900a69f17d2b10bf87a6982e15f2062e39e6a049f40655cade46b885e091acba"
+  },
+  "refit_timing": {
+    "garch": {
+      "refits": 168,
+      "first_fit": "2012-01-04",
+      "last_fit": "2025-12-15",
+      "strictly_historical_fit_cutoffs": true,
+      "quantile_linear_program_fallbacks": 0
+    },
+    "gjr": {
+      "refits": 168,
+      "first_fit": "2012-01-04",
+      "last_fit": "2025-12-15",
+      "strictly_historical_fit_cutoffs": true,
+      "quantile_linear_program_fallbacks": 0
+    },
+    "qr_0.05": {
+      "refits": 167,
+      "first_fit": "2012-02-03",
+      "last_fit": "2025-12-15",
+      "strictly_historical_fit_cutoffs": true,
+      "quantile_linear_program_fallbacks": 0
+    },
+    "qr_0.01": {
+      "refits": 167,
+      "first_fit": "2012-02-03",
+      "last_fit": "2025-12-15",
+      "strictly_historical_fit_cutoffs": true,
+      "quantile_linear_program_fallbacks": 0
+    }
+  }
+}

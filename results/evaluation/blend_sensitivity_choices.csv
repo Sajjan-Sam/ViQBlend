@@ -1,0 +1,13 @@
+snapshot,market,alpha,component,variant,validation_loss
+discovery,India,0.050000000000000003,adaptive,expert_rate_5,0.084177906915010869
+discovery,India,0.050000000000000003,tail,variance_gaussian_mean_temp_1,0.084987085898146658
+discovery,India,0.01,adaptive,expert_rate_5,0.023487077462430259
+discovery,India,0.01,tail,variance_temp_1,0.023451633368872953
+expanded,India,0.050000000000000003,adaptive,expert_rate_5,0.084805913530322019
+expanded,India,0.050000000000000003,tail,variance_gaussian_mean_temp_1,0.085276073762136542
+expanded,India,0.01,adaptive,expert_share_0.05,0.023378317484642332
+expanded,India,0.01,tail,variance_temp_1,0.023393359462439249
+expanded,US,0.050000000000000003,adaptive,expert_share_0.005,0.14010580802412914
+expanded,US,0.050000000000000003,tail,variance_student_sum_temp_10,0.14044905889254994
+expanded,US,0.01,adaptive,expert_share_0.001,0.042954172824955172
+expanded,US,0.01,tail,variance_gaussian_mean_temp_1,0.042868600078166161

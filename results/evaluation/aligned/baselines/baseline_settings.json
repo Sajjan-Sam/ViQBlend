@@ -1,0 +1,302 @@
+{
+  "India": {
+    "0.05": {
+      "B1": {
+        "p_order": 10,
+        "window": 252,
+        "depth": 2
+      },
+      "B2": {
+        "scale": 2.0,
+        "lifetime": 8,
+        "offset": 5.0
+      },
+      "B3": {
+        "lr": 0.05,
+        "window": 100,
+        "Csat": 5.0,
+        "KI": 10.0,
+        "scorecast": true
+      },
+      "B4": {
+        "window": 504,
+        "mixing": 0.01,
+        "expert_eta": 2.72
+      },
+      "B5": {
+        "lr": 0.05,
+        "window": 100
+      },
+      "B6": {
+        "gamma": 0.05,
+        "burnin": 100,
+        "sentinel": 3.0
+      },
+      "B7": {
+        "lr": 0.01,
+        "p_order": 2,
+        "bias": 1.0
+      },
+      "B8": {
+        "lr": 0.05,
+        "window": 100
+      },
+      "R1": {},
+      "R2": {
+        "eta": 0.2,
+        "gamma": 0.0
+      },
+      "R3": {
+        "eta": 0.2,
+        "gamma": 0.2
+      },
+      "R4": {
+        "features": [
+          "intercept",
+          "log_VIX_Lag1",
+          "RV_21"
+        ],
+        "refit": 21
+      },
+      "TWC": {
+        "window": 252
+      },
+      "RWC": {
+        "window": 252,
+        "decay": 0.97
+      },
+      "GJR": {
+        "refit": 21,
+        "distribution": "Student-t"
+      },
+      "GJR_R2": {
+        "eta": 0.025,
+        "gamma": 0.0
+      }
+    },
+    "0.01": {
+      "B1": {
+        "p_order": 10,
+        "window": 252,
+        "depth": 2
+      },
+      "B2": {
+        "scale": 2.0,
+        "lifetime": 8,
+        "offset": 5.0
+      },
+      "B3": {
+        "lr": 0.01,
+        "window": 100,
+        "Csat": 5.0,
+        "KI": 1.0,
+        "scorecast": true
+      },
+      "B4": {
+        "window": 126,
+        "mixing": 0.001,
+        "expert_eta": 2.72
+      },
+      "B5": {
+        "lr": 0.05,
+        "window": 252
+      },
+      "B6": {
+        "gamma": 0.01,
+        "burnin": 100,
+        "sentinel": 3.0
+      },
+      "B7": {
+        "lr": 0.01,
+        "p_order": 2,
+        "bias": 1.0
+      },
+      "B8": {
+        "lr": 0.1,
+        "window": 100
+      },
+      "R1": {},
+      "R2": {
+        "eta": 0.025,
+        "gamma": 0.0
+      },
+      "R3": {
+        "eta": 0.025,
+        "gamma": 0.025
+      },
+      "R4": {
+        "features": [
+          "intercept",
+          "log_VIX_Lag1",
+          "RV_21"
+        ],
+        "refit": 21
+      },
+      "TWC": {
+        "window": 504
+      },
+      "RWC": {
+        "window": 252,
+        "decay": 0.995
+      },
+      "GJR": {
+        "refit": 21,
+        "distribution": "Student-t"
+      },
+      "GJR_R2": {
+        "eta": 0.1,
+        "gamma": 0.0
+      }
+    }
+  },
+  "US": {
+    "0.05": {
+      "B1": {
+        "p_order": 10,
+        "window": 252,
+        "depth": 2
+      },
+      "B2": {
+        "scale": 2.0,
+        "lifetime": 8,
+        "offset": 5.0
+      },
+      "B3": {
+        "lr": 0.01,
+        "window": 100,
+        "Csat": 5.0,
+        "KI": 1.0,
+        "scorecast": true
+      },
+      "B4": {
+        "window": 504,
+        "mixing": 0.001,
+        "expert_eta": 2.72
+      },
+      "B5": {
+        "lr": 0.01,
+        "window": 100
+      },
+      "B6": {
+        "gamma": 0.025,
+        "burnin": 100,
+        "sentinel": 3.0
+      },
+      "B7": {
+        "lr": 0.01,
+        "p_order": 1,
+        "bias": 1.0
+      },
+      "B8": {
+        "lr": 0.01,
+        "window": 100
+      },
+      "R1": {},
+      "R2": {
+        "eta": 0.025,
+        "gamma": 0.0
+      },
+      "R3": {
+        "eta": 0.025,
+        "gamma": 0.025
+      },
+      "R4": {
+        "features": [
+          "intercept",
+          "log_VIX_Lag1",
+          "RV_21"
+        ],
+        "refit": 21
+      },
+      "TWC": {
+        "window": 252
+      },
+      "RWC": {
+        "window": 252,
+        "decay": 0.995
+      },
+      "GJR": {
+        "refit": 21,
+        "distribution": "Student-t"
+      },
+      "GJR_R2": {
+        "eta": 0.025,
+        "gamma": 0.0
+      }
+    },
+    "0.01": {
+      "B1": {
+        "p_order": 5,
+        "window": 252,
+        "depth": 2
+      },
+      "B2": {
+        "scale": 5.0,
+        "lifetime": 8,
+        "offset": 5.0
+      },
+      "B3": {
+        "lr": 0.05,
+        "window": 100,
+        "Csat": 5.0,
+        "KI": 10.0,
+        "scorecast": true
+      },
+      "B4": {
+        "window": 126,
+        "mixing": 0.001,
+        "expert_eta": 2.72
+      },
+      "B5": {
+        "lr": 0.01,
+        "window": 252
+      },
+      "B6": {
+        "gamma": 0.005,
+        "burnin": 100,
+        "sentinel": 3.0
+      },
+      "B7": {
+        "lr": 0.01,
+        "p_order": 1,
+        "bias": 1.0
+      },
+      "B8": {
+        "lr": 0.01,
+        "window": 252
+      },
+      "R1": {},
+      "R2": {
+        "eta": 0.1,
+        "gamma": 0.0
+      },
+      "R3": {
+        "eta": 0.1,
+        "gamma": 0.1
+      },
+      "R4": {
+        "features": [
+          "intercept",
+          "log_VIX_Lag1",
+          "RV_21"
+        ],
+        "refit": 21
+      },
+      "TWC": {
+        "window": 126
+      },
+      "RWC": {
+        "window": 252,
+        "decay": 0.995
+      },
+      "GJR": {
+        "refit": 21,
+        "distribution": "Student-t"
+      },
+      "GJR_R2": {
+        "eta": 0.2,
+        "gamma": 0.0
+      }
+    }
+  }
+}

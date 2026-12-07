@@ -1,0 +1,13 @@
+{
+  "fresh_fred_confirmed_closes": 2509,
+  "cboe_fred_overlap_sessions": 2511,
+  "cboe_fred_differing_closes_above_half_cent": 9,
+  "nse_november_bulk_confirmed_closes": 19,
+  "nse_independent_daily_spot_checks": [
+    "2026-11-08",
+    "2026-11-27"
+  ],
+  "india_missing_vix_count": 135,
+  "india_missing_vix_first": "2010-01-04",
+  "india_missing_vix_last": "2010-07-16"
+}

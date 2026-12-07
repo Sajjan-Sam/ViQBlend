@@ -1,0 +1,7 @@
+[
+  {"file":"cboe_spx.csv","date_utc":"2026-12-03","url":"https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv","sha256":"f5a265a5420aa0134e513a183a71519b031b61c7ba91af059922bc6501ac377a"},
+  {"file":"fred_current.csv","date_utc":"2026-12-03","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500","sha256":"8753d5061be332b57d6288f3ac4685ec340729ed5107b7de190ed3b634724936"},
+  {"file":"nse_2026-11-08.csv","date_utc":"2026-12-03","url":"https://archives.nseindia.com/content/indices/ind_close_all_08112026.csv","sha256":"6c9a4ff82fc00d57740d4fd53417c3e30e79be78719efd9c737bfc68ab78f940"},
+  {"file":"nse_2026-11-27.csv","date_utc":"2026-12-03","url":"https://archives.nseindia.com/content/indices/ind_close_all_27112026.csv","sha256":"aad854b283950a876f6efa9ef779fb8d4a66b3d345ce190d19bbd871c2f81428"},
+  {"file":"nse_nov_2026_nifty50.json","date_utc":"2026-12-03","method":"POST","request":{"cinfo":"{\"name\":\"NIFTY 50\",\"startDate\":\"01-Nov-2026\",\"endDate\":\"27-Nov-2026\",\"indexName\":\"NIFTY 50\"}"},"url":"https://www.niftyindices.com/BackPage/getHistoricaldatatabletoString","sha256":"f7d1d7f75e03a389b179c4e62028c4b014f2e78bed01705a41b044e79ce4ca66"}
+]

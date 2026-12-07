@@ -1,0 +1,153 @@
+market,alpha,model_id,parameters,validation_QL,frozen_from_India
+India,0.05,R2,"{""eta"": 0.025, ""gamma"": 0.0}",0.0871166397098541,False
+India,0.05,R2,"{""eta"": 0.05, ""gamma"": 0.0}",0.0873813975062281,False
+India,0.05,R2,"{""eta"": 0.1, ""gamma"": 0.0}",0.0880813233649206,False
+India,0.05,R2,"{""eta"": 0.2, ""gamma"": 0.0}",0.086537575971795,False
+India,0.05,R3,"{""eta"": 0.025, ""gamma"": 0.0}",0.0871166397098541,False
+India,0.05,R3,"{""eta"": 0.025, ""gamma"": 0.00625}",0.0871108482541761,False
+India,0.05,R3,"{""eta"": 0.025, ""gamma"": 0.0125}",0.0871050567984981,False
+India,0.05,R3,"{""eta"": 0.025, ""gamma"": 0.025}",0.0870934738871421,False
+India,0.05,R3,"{""eta"": 0.05, ""gamma"": 0.0}",0.0873813975062281,False
+India,0.05,R3,"{""eta"": 0.05, ""gamma"": 0.0125}",0.0873693980165393,False
+India,0.05,R3,"{""eta"": 0.05, ""gamma"": 0.025}",0.0873573985268506,False
+India,0.05,R3,"{""eta"": 0.05, ""gamma"": 0.05}",0.0873333995474731,False
+India,0.05,R3,"{""eta"": 0.1, ""gamma"": 0.0}",0.0880813233649206,False
+India,0.05,R3,"{""eta"": 0.1, ""gamma"": 0.025}",0.0880742295445816,False
+India,0.05,R3,"{""eta"": 0.1, ""gamma"": 0.05}",0.0880671357242427,False
+India,0.05,R3,"{""eta"": 0.1, ""gamma"": 0.1}",0.0880529480835648,False
+India,0.05,R3,"{""eta"": 0.2, ""gamma"": 0.0}",0.086537575971795,False
+India,0.05,R3,"{""eta"": 0.2, ""gamma"": 0.05}",0.0865087704296681,False
+India,0.05,R3,"{""eta"": 0.2, ""gamma"": 0.1}",0.0864799648875412,False
+India,0.05,R3,"{""eta"": 0.2, ""gamma"": 0.2}",0.0864223538032875,False
+India,0.05,B2,"{""lifetime"": 4, ""offset"": 5.0, ""scale"": 2.0}",0.0872533042293368,False
+India,0.05,B2,"{""lifetime"": 8, ""offset"": 5.0, ""scale"": 2.0}",0.0838253715994953,False
+India,0.05,B2,"{""lifetime"": 4, ""offset"": 5.0, ""scale"": 5.0}",0.0933512224768123,False
+India,0.05,B2,"{""lifetime"": 8, ""offset"": 5.0, ""scale"": 5.0}",0.0877029936219813,False
+India,0.05,B2,"{""lifetime"": 4, ""offset"": 5.0, ""scale"": 10.0}",0.0963262839742088,False
+India,0.05,B2,"{""lifetime"": 8, ""offset"": 5.0, ""scale"": 10.0}",0.0902470724528186,False
+India,0.05,B3,"{""Csat"": 5.0, ""KI"": 1.0, ""lr"": 0.01, ""scorecast"": true, ""window"": 100}",0.0873922209493553,False
+India,0.05,B3,"{""Csat"": 5.0, ""KI"": 10.0, ""lr"": 0.01, ""scorecast"": true, ""window"": 100}",0.0877680185917633,False
+India,0.05,B3,"{""Csat"": 5.0, ""KI"": 1.0, ""lr"": 0.05, ""scorecast"": true, ""window"": 100}",0.0864716414301356,False
+India,0.05,B3,"{""Csat"": 5.0, ""KI"": 10.0, ""lr"": 0.05, ""scorecast"": true, ""window"": 100}",0.0860219443856245,False
+India,0.05,B3,"{""Csat"": 5.0, ""KI"": 1.0, ""lr"": 0.1, ""scorecast"": true, ""window"": 100}",0.0882347121534539,False
+India,0.05,B3,"{""Csat"": 5.0, ""KI"": 10.0, ""lr"": 0.1, ""scorecast"": true, ""window"": 100}",0.088470252271847,False
+India,0.05,B4,"{""expert_eta"": 2.72, ""mixing"": 0.001, ""window"": 126}",0.0887114115216935,False
+India,0.05,B4,"{""expert_eta"": 2.72, ""mixing"": 0.01, ""window"": 126}",0.0876673775057702,False
+India,0.05,B4,"{""expert_eta"": 2.72, ""mixing"": 0.001, ""window"": 252}",0.0859619757990578,False
+India,0.05,B4,"{""expert_eta"": 2.72, ""mixing"": 0.01, ""window"": 252}",0.0852808306102542,False
+India,0.05,B4,"{""expert_eta"": 2.72, ""mixing"": 0.001, ""window"": 504}",0.0859846185294781,False
+India,0.05,B4,"{""expert_eta"": 2.72, ""mixing"": 0.01, ""window"": 504}",0.0848810487528458,False
+India,0.05,B5,"{""lr"": 0.01, ""window"": 100}",0.0874333363010529,False
+India,0.05,B5,"{""lr"": 0.01, ""window"": 252}",0.0875304988871617,False
+India,0.05,B5,"{""lr"": 0.05, ""window"": 100}",0.0853566829698146,False
+India,0.05,B5,"{""lr"": 0.05, ""window"": 252}",0.0860861611912979,False
+India,0.05,B5,"{""lr"": 0.1, ""window"": 100}",0.0883939996130363,False
+India,0.05,B5,"{""lr"": 0.1, ""window"": 252}",0.0857695055545322,False
+India,0.05,B5,"{""lr"": 0.5, ""window"": 100}",0.1108245853832109,False
+India,0.05,B5,"{""lr"": 0.5, ""window"": 252}",0.1341016475427905,False
+India,0.05,B6,"{""burnin"": 100, ""gamma"": 0.005, ""sentinel"": 3.0}",0.0883300030574712,False
+India,0.05,B6,"{""burnin"": 100, ""gamma"": 0.01, ""sentinel"": 3.0}",0.0869606508344583,False
+India,0.05,B6,"{""burnin"": 100, ""gamma"": 0.025, ""sentinel"": 3.0}",0.091189580060077,False
+India,0.05,B6,"{""burnin"": 100, ""gamma"": 0.05, ""sentinel"": 3.0}",0.0867848181349523,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.001, ""p_order"": 1}",0.0951323787077413,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.001, ""p_order"": 2}",0.0873553896812877,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.01, ""p_order"": 1}",0.0907861913038068,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.01, ""p_order"": 2}",0.0859361523006858,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.05, ""p_order"": 1}",0.088085689700343,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.05, ""p_order"": 2}",0.089437991861984,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.1, ""p_order"": 1}",0.08933942142321,False
+India,0.05,B7,"{""bias"": 1.0, ""lr"": 0.1, ""p_order"": 2}",0.0934812048926955,False
+India,0.05,B8,"{""lr"": 0.01, ""window"": 100}",0.0875367078743802,False
+India,0.05,B8,"{""lr"": 0.01, ""window"": 252}",0.0877618624576427,False
+India,0.05,B8,"{""lr"": 0.05, ""window"": 100}",0.0857265995458607,False
+India,0.05,B8,"{""lr"": 0.05, ""window"": 252}",0.0861648370180501,False
+India,0.05,B8,"{""lr"": 0.1, ""window"": 100}",0.0890270230833705,False
+India,0.05,B8,"{""lr"": 0.1, ""window"": 252}",0.0866197176297116,False
+India,0.05,B8,"{""lr"": 0.5, ""window"": 100}",0.1061644670357283,False
+India,0.05,B8,"{""lr"": 0.5, ""window"": 252}",0.106186917020665,False
+India,0.05,TWC,"{""window"": 126}",0.090468659397097,False
+India,0.05,TWC,"{""window"": 252}",0.0868037943891603,False
+India,0.05,TWC,"{""window"": 504}",0.0869132571219516,False
+India,0.05,RWC,"{""decay"": 0.97, ""window"": 252}",0.0868070687229839,False
+India,0.05,RWC,"{""decay"": 0.99, ""window"": 252}",0.0877538536927731,False
+India,0.05,RWC,"{""decay"": 0.995, ""window"": 252}",0.08802615146168,False
+India,0.05,B1,"{""depth"": 2, ""p_order"": 5, ""window"": 252}",0.0900292952152313,False
+India,0.05,B1,"{""depth"": 4, ""p_order"": 5, ""window"": 252}",0.0894260359089893,False
+India,0.05,B1,"{""depth"": 2, ""p_order"": 10, ""window"": 252}",0.0869775329205011,False
+India,0.05,B1,"{""depth"": 4, ""p_order"": 10, ""window"": 252}",0.0912466593437043,False
+India,0.01,R2,"{""eta"": 0.025, ""gamma"": 0.0}",0.0242149515434375,False
+India,0.01,R2,"{""eta"": 0.05, ""gamma"": 0.0}",0.0242518298151508,False
+India,0.01,R2,"{""eta"": 0.1, ""gamma"": 0.0}",0.0243255863585774,False
+India,0.01,R2,"{""eta"": 0.2, ""gamma"": 0.0}",0.0246410821171728,False
+India,0.01,R3,"{""eta"": 0.025, ""gamma"": 0.0}",0.0242149515434375,False
+India,0.01,R3,"{""eta"": 0.025, ""gamma"": 0.00625}",0.024209155156043,False
+India,0.01,R3,"{""eta"": 0.025, ""gamma"": 0.0125}",0.0242033587686485,False
+India,0.01,R3,"{""eta"": 0.025, ""gamma"": 0.025}",0.0241917659938595,False
+India,0.01,R3,"{""eta"": 0.05, ""gamma"": 0.0}",0.0242518298151508,False
+India,0.01,R3,"{""eta"": 0.05, ""gamma"": 0.0125}",0.0242402370403618,False
+India,0.01,R3,"{""eta"": 0.05, ""gamma"": 0.025}",0.0242286442655728,False
+India,0.01,R3,"{""eta"": 0.05, ""gamma"": 0.05}",0.0242054587159948,False
+India,0.01,R3,"{""eta"": 0.1, ""gamma"": 0.0}",0.0243255863585774,False
+India,0.01,R3,"{""eta"": 0.1, ""gamma"": 0.025}",0.0243024008089994,False
+India,0.01,R3,"{""eta"": 0.1, ""gamma"": 0.05}",0.0242792152594214,False
+India,0.01,R3,"{""eta"": 0.1, ""gamma"": 0.1}",0.0242328441602654,False
+India,0.01,R3,"{""eta"": 0.2, ""gamma"": 0.0}",0.0246410821171728,False
+India,0.01,R3,"{""eta"": 0.2, ""gamma"": 0.05}",0.0245947110180168,False
+India,0.01,R3,"{""eta"": 0.2, ""gamma"": 0.1}",0.0245483399188608,False
+India,0.01,R3,"{""eta"": 0.2, ""gamma"": 0.2}",0.0244555977205487,False
+India,0.01,B2,"{""lifetime"": 4, ""offset"": 5.0, ""scale"": 2.0}",0.0248104910649805,False
+India,0.01,B2,"{""lifetime"": 8, ""offset"": 5.0, ""scale"": 2.0}",0.0231972518918062,False
+India,0.01,B2,"{""lifetime"": 4, ""offset"": 5.0, ""scale"": 5.0}",0.0293889185564504,False
+India,0.01,B2,"{""lifetime"": 8, ""offset"": 5.0, ""scale"": 5.0}",0.0258141944518579,False
+India,0.01,B2,"{""lifetime"": 4, ""offset"": 5.0, ""scale"": 10.0}",0.0272222174421087,False
+India,0.01,B2,"{""lifetime"": 8, ""offset"": 5.0, ""scale"": 10.0}",0.0275396664938975,False
+India,0.01,B3,"{""Csat"": 5.0, ""KI"": 1.0, ""lr"": 0.01, ""scorecast"": true, ""window"": 100}",0.0239081927086701,False
+India,0.01,B3,"{""Csat"": 5.0, ""KI"": 10.0, ""lr"": 0.01, ""scorecast"": true, ""window"": 100}",0.0239374940412803,False
+India,0.01,B3,"{""Csat"": 5.0, ""KI"": 1.0, ""lr"": 0.05, ""scorecast"": true, ""window"": 100}",0.024583698786986,False
+India,0.01,B3,"{""Csat"": 5.0, ""KI"": 10.0, ""lr"": 0.05, ""scorecast"": true, ""window"": 100}",0.0246097641445091,False
+India,0.01,B3,"{""Csat"": 5.0, ""KI"": 1.0, ""lr"": 0.1, ""scorecast"": true, ""window"": 100}",0.0253153131651234,False
+India,0.01,B3,"{""Csat"": 5.0, ""KI"": 10.0, ""lr"": 0.1, ""scorecast"": true, ""window"": 100}",0.0253670619392234,False
+India,0.01,B4,"{""expert_eta"": 2.72, ""mixing"": 0.001, ""window"": 126}",0.0272720673041028,False
+India,0.01,B4,"{""expert_eta"": 2.72, ""mixing"": 0.01, ""window"": 126}",0.0274871356401967,False
+India,0.01,B4,"{""expert_eta"": 2.72, ""mixing"": 0.001, ""window"": 252}",0.0276147971191163,False
+India,0.01,B4,"{""expert_eta"": 2.72, ""mixing"": 0.01, ""window"": 252}",0.0274801300767124,False
+India,0.01,B4,"{""expert_eta"": 2.72, ""mixing"": 0.001, ""window"": 504}",0.0274297385274197,False
+India,0.01,B4,"{""expert_eta"": 2.72, ""mixing"": 0.01, ""window"": 504}",0.027801326564558,False
+India,0.01,B5,"{""lr"": 0.01, ""window"": 100}",0.0242173943975562,False
+India,0.01,B5,"{""lr"": 0.01, ""window"": 252}",0.024254553172038,False
+India,0.01,B5,"{""lr"": 0.05, ""window"": 100}",0.0244059250030328,False
+India,0.01,B5,"{""lr"": 0.05, ""window"": 252}",0.0237166044676163,False
+India,0.01,B5,"{""lr"": 0.1, ""window"": 100}",0.0239960805866097,False
+India,0.01,B5,"{""lr"": 0.1, ""window"": 252}",0.0241479816548336,False
+India,0.01,B5,"{""lr"": 0.5, ""window"": 100}",0.0325174994079684,False
+India,0.01,B5,"{""lr"": 0.5, ""window"": 252}",0.0313794016386911,False
+India,0.01,B6,"{""burnin"": 100, ""gamma"": 0.005, ""sentinel"": 3.0}",0.0240484860310446,False
+India,0.01,B6,"{""burnin"": 100, ""gamma"": 0.01, ""sentinel"": 3.0}",0.0235847002057032,False
+India,0.01,B6,"{""burnin"": 100, ""gamma"": 0.025, ""sentinel"": 3.0}",0.0307015080188442,False
+India,0.01,B6,"{""burnin"": 100, ""gamma"": 0.05, ""sentinel"": 3.0}",0.0450803776551012,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.001, ""p_order"": 1}",0.0310942710602389,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.001, ""p_order"": 2}",0.0241908473745673,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.01, ""p_order"": 1}",0.0242018449148368,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.01, ""p_order"": 2}",0.0231387382504248,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.05, ""p_order"": 1}",0.0266846970069136,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.05, ""p_order"": 2}",0.023344946203276,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.1, ""p_order"": 1}",0.0284837066156017,False
+India,0.01,B7,"{""bias"": 1.0, ""lr"": 0.1, ""p_order"": 2}",0.0243519560498651,False
+India,0.01,B8,"{""lr"": 0.01, ""window"": 100}",0.0242576618008881,False
+India,0.01,B8,"{""lr"": 0.01, ""window"": 252}",0.0243456303175625,False
+India,0.01,B8,"{""lr"": 0.05, ""window"": 100}",0.0244176511242529,False
+India,0.01,B8,"{""lr"": 0.05, ""window"": 252}",0.0248322878762367,False
+India,0.01,B8,"{""lr"": 0.1, ""window"": 100}",0.0236166885655952,False
+India,0.01,B8,"{""lr"": 0.1, ""window"": 252}",0.0249558102927401,False
+India,0.01,B8,"{""lr"": 0.5, ""window"": 100}",0.0303659154919684,False
+India,0.01,B8,"{""lr"": 0.5, ""window"": 252}",0.0333469704389216,False
+India,0.01,TWC,"{""window"": 126}",0.0265331349685362,False
+India,0.01,TWC,"{""window"": 252}",0.0252263302187939,False
+India,0.01,TWC,"{""window"": 504}",0.0236520643363979,False
+India,0.01,RWC,"{""decay"": 0.97, ""window"": 252}",0.0261575810536081,False
+India,0.01,RWC,"{""decay"": 0.99, ""window"": 252}",0.0243728715063066,False
+India,0.01,RWC,"{""decay"": 0.995, ""window"": 252}",0.0240885985571814,False
+India,0.01,B1,"{""depth"": 2, ""p_order"": 5, ""window"": 252}",0.0247172659858186,False
+India,0.01,B1,"{""depth"": 4, ""p_order"": 5, ""window"": 252}",0.0283579385500723,False
+India,0.01,B1,"{""depth"": 2, ""p_order"": 10, ""window"": 252}",0.0237679495547553,False
+India,0.01,B1,"{""depth"": 4, ""p_order"": 10, ""window"": 252}",0.0259167887524652,False

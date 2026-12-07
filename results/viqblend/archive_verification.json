@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "forecast_replay": [
+    {
+      "market": "India",
+      "dates": 2335,
+      "test_dates": 1716,
+      "unissued_crossings": 0,
+      "issued_crossings": 0
+    },
+    {
+      "market": "US",
+      "dates": 1985,
+      "test_dates": 1483,
+      "unissued_crossings": 0,
+      "issued_crossings": 0
+    }
+  ],
+  "validation_grid_replayed": true,
+  "historical_tests_exposed": true,
+  "confirmatory": false,
+  "archive_source_sha256": {
+    "results/vtag_e_20261201/daily_forecasts.csv": "d66e30143829e9d00a794c766460b2bd6193127fe08aaf63ddcafd65356ff6fb",
+    "results/daily_forecasts.csv": "8ab723713f264e21315e0e18fd2a115401cf323a5aaa9a0f0cc16a413be1cb39",
+    "results/robustness_forecasts.csv": "244d620291138f0becdfdfa9c0b89900e1ca182395fa86e3262d551d6030f6fd",
+    "results/retuned_20261201_final/daily_forecasts.csv": "c8172f6aa6a31939b740175833d4fa4037d65c9e96aadda739496f70b36245e5",
+    "results/audit_round2/safety_rerun/daily_forecasts.csv": "c8172f6aa6a31939b740175833d4fa4037d65c9e96aadda739496f70b36245e5"
+  },
+  "verified_pair_comparisons": 416,
+  "bootstrap_rows": 1248,
+  "beats_all_established_archive_points": true,
+  "beats_all_established_points_after_common_rearrangement": true,
+  "all_established_pointwise_block20_intervals_below_zero": false,
+  "leader_intervals_crossing_zero": 3,
+  "compared_against_earlier_research_trials": true,
+  "forecast_sha256": "2c3975a797a5fd61e57256d6325befa1946148623abefb90639b45eb8731de9a",
+  "all_archive_sha256": "62b48cb5331ddcc0b0e122cbc3f7f0c6c3fabcb0a3bbef70d10d4a4fce16259e"
+}
